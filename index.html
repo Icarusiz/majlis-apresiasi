@@ -1971,7 +1971,7 @@ td.no{color:var(--faint)}
     var names = $("#hostNames").value.split(/\n/).map(function(s){ return s.trim(); }).filter(Boolean);
     var ul = $("#hostList"); ul.textContent = ""; links = [];
     names.forEach(function(n){
-      var url = SITE_URL + "#" + slug(n) + ". Use laptop/pc for the best experience."; links.push(n + ": " + url);
+      var url = SITE_URL + "#" + slug(n) + ". Mun mok kacak gik pake laptop/pc."; links.push(n + ": " + url);
       var li = el("li"), label = el("div"), b = el("button", "Salin", "btn btn-ghost btn-sm");
       label.style.minWidth = "0"; label.appendChild(el("div", n)); label.appendChild(el("code", url)); b.type = "button";
       b.addEventListener("click", function(){ try{ navigator.clipboard.writeText(url).then(function(){ b.textContent = "Disalin"; }, function(){ b.textContent = "Pilih teks"; }); }catch(e){ b.textContent = "Pilih teks"; } });
@@ -1989,7 +1989,7 @@ td.no{color:var(--faint)}
 })();
 </script>
 
-<script type="module" src="bar.js"></script>
+<script type="module" src="bar.js?v=3"></script>
 <script>
 ["touchstart", "click"].forEach(function (evt) {
   window.addEventListener(evt, function () {
