@@ -380,9 +380,9 @@ function buildCandidates() {
   return list;
 }
 
-function updateSoundButton(hasActiveVideo) {
+function updateSoundButton() {
   if (!soundBtn) return;
-  const show = CONFIG.settings.showSoundToggle !== false && !!hasActiveVideo;
+  const show = CONFIG.settings.showSoundToggle !== false && !!(bgm && bgm.src);
   soundBtn.hidden = !show;
   soundBtn.setAttribute("aria-pressed", String(!isMuted));
   const ic = soundBtn.querySelector(".ic");
@@ -482,8 +482,8 @@ function loadVideoInto(videoEl, candidate) {
     };
 
     clearVideo(videoEl);
-    videoEl.muted = isMuted;
-    videoEl.defaultMuted = isMuted;
+    videoEl.muted = true;
+    videoEl.defaultMuted = true;
     videoEl.loop = candidate.loop;
     videoEl.playsInline = true;
     videoEl.setAttribute("playsinline", "");
@@ -584,19 +584,9 @@ function pickTargetEl(candidate) {
 }
 
 function safePlay(videoEl) {
-  videoEl.muted = isMuted;
+  videoEl.muted = true;
   const p = videoEl.play();
-  if (p && typeof p.catch === "function") {
-    return p.catch(() => {
-      if (!isMuted) {
-        isMuted = true;
-        videoEl.muted = true;
-        if (activeEl === videoEl) updateSoundButton(true);
-        const p2 = videoEl.play();
-        if (p2 && typeof p2.catch === "function") return p2.catch(() => {});
-      }
-    });
-  }
+  if (p && typeof p.catch === "function") return p.catch(() => {});
   return Promise.resolve();
 }
 
@@ -643,7 +633,7 @@ async function sync(forceRestart = false) {
       if (candidate.kind === "video") {
         const alreadyReady = !restartThis && nextEl.dataset.mediaKey === candidate.key && nextEl.readyState >= 2;
         if (alreadyReady) {
-          nextEl.muted = isMuted;
+          nextEl.muted = true;
           nextEl.loop = candidate.loop;
           nextEl.playbackRate = candidate.playbackRate;
           nextEl.style.objectFit = candidate.fit;
@@ -716,45 +706,54 @@ function schedule() {
   });
 }
 
+// Dedicated seamless BGM using door.mp4's audio track
+const doorEntry = normalizeEntry(CONFIG.door, "door", "video");
+const bgm = new Audio(doorEntry ? doorEntry.srcs[0] : "");
+bgm.loop = true;
+bgm.preload = "auto";
+
+function startBgm() {
+  if (!bgm.src) return Promise.resolve();
+  bgm.muted = isMuted;
+  return bgm.play().catch(() => {
+    isMuted = true;
+    bgm.muted = true;
+    updateSoundButton();
+  });
+}
+
 if (soundBtn) {
   soundBtn.addEventListener("click", () => {
     isMuted = !isMuted;
-    videos.forEach((v) => { v.muted = isMuted; });
-    if (activeEl && activeEl.tagName === "VIDEO" && activeEl.classList.contains("is-active") && activeEl.paused && !document.hidden) {
-      safePlay(activeEl);
-    }
-    updateSoundButton(!!activeKey && activeKind === "video");
+    bgm.muted = isMuted;
+    if (!isMuted && bgm.paused) startBgm();
+    updateSoundButton();
   });
 }
 
 function unlockAudio(e) {
   if (soundBtn && soundBtn.contains(e.target)) return;
-
   isMuted = false;
-  videos.forEach((v) => {
-    v.muted = false;
-    v.defaultMuted = false;
-    v.volume = 1;
-  });
-
-  if (activeEl && activeEl.tagName === "VIDEO" && activeEl.classList.contains("is-active")) {
-    activeEl.muted = false;
-    activeEl.play().then(() => {
-      updateSoundButton(true);
-      window.removeEventListener("click", unlockAudio, true);
-      window.removeEventListener("touchend", unlockAudio, true);
-    }).catch(() => {});
-  }
+  bgm.muted = false;
+  bgm.volume = 1;
+  bgm.play().then(() => {
+    updateSoundButton();
+    window.removeEventListener("click", unlockAudio, true);
+    window.removeEventListener("touchend", unlockAudio, true);
+  }).catch(() => {});
 }
 window.addEventListener("click", unlockAudio, true);
 window.addEventListener("touchend", unlockAudio, true);
 
 document.addEventListener("visibilitychange", () => {
-  if (!activeEl || activeEl.tagName !== "VIDEO" || !activeEl.classList.contains("is-active")) return;
   if (document.hidden) {
-    try { activeEl.pause(); } catch (e) {}
+    try { bgm.pause(); } catch (e) {}
+    if (activeEl && activeEl.tagName === "VIDEO") try { activeEl.pause(); } catch (e) {}
   } else {
-    safePlay(activeEl);
+    if (!isMuted) startBgm();
+    if (activeEl && activeEl.tagName === "VIDEO" && activeEl.classList.contains("is-active")) {
+      safePlay(activeEl);
+    }
   }
 });
 
