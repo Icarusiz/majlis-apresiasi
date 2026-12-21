@@ -1,0 +1,2003 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120e0d">
+<script>
+(function(){
+  try{
+    var saved = localStorage.getItem("abpm-theme");
+    document.documentElement.dataset.theme = (saved === "classic" || saved === "firehouse") ? saved : "firehouse";
+  }catch(e){
+    document.documentElement.dataset.theme = "firehouse";
+  }
+})();
+</script>
+<meta name="description" content="MAJLIS APRESIASI AKADEMI BOMBA DAN PENYELAMAT MALAYSIA WILAYAH SARAWAK 2026 · Hotel Pullman Kuching">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Majlis Apresiasi — ABPM Wilayah Sarawak 2026">
+<meta property="og:description" content="Jemputan rasmi ke Majlis Apresiasi Akademi Bomba dan Penyelamat Malaysia Wilayah Sarawak 2026 di Hotel Pullman Kuching.">
+<meta name="robots" content="noindex, nofollow"><!-- a real invite stays out of search; delete this line only for a public demo -->
+<meta property="og:image" content="https://pub-2c5fb8c9ef2b45ccbc5872c37c619983.r2.dev">
+<script>
+  // Single source of truth for Cloudflare R2 videos & images
+  window.R2_BASE_URL = "https://pub-2c5fb8c9ef2b45ccbc5872c37c619983.r2.dev"; // <-- Replace with your R2 Custom Domain or pub-xxx.r2.dev URL (no trailing slash)
+  window.r2Url = function (path) {
+    if (!path) return "";
+    if (/^(https?:|data:|blob:)/i.test(path)) return path;
+    return String(window.R2_BASE_URL || "").replace(/\/+$/, "") + "/" + String(path).replace(/^\/+/, "");
+  };
+</script>
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Majlis Apresiasi Akademi Bomba dan Penyelamat Malaysia Wilayah Sarawak">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23120e0d'/%3E%3Cpath d='M32 10l6.5 9.5 11-3-2.5 11 9.5 6.5-9.5 6.5 2.5 11-11-3L32 54l-6.5-9.5-11 3 2.5-11L7.5 32l9.5-6.5-2.5-11 11 3z' fill='none' stroke='%23c5a56c' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23a53529'/%3E%3C/svg%3E">
+<title>Majlis Apresiasi — ABPM Wilayah Sarawak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<style>
+/* ==========================================================================
+   MAJLIS APRESIASI — ABPM WILAYAH SARAWAK
+   Quiet editorial stationery inside a clean architectural perimeter frame.
+   Open video-first door (no card covering the video), solid ink typography,
+   hairline dividers, natural transitions.
+   ========================================================================== */
+:root{
+  color-scheme: dark;
+  --bg:#0f1515;
+  --bg-rgb:15, 21, 21;
+  --surface:#141c1c;
+  --surface-hover:#1a2424;
+  --sheet:rgba(15, 21, 21, .96);
+  --fg:#eff2ee;
+  --muted:#a4b2ad;
+  --faint:#6f7e79;
+  --line:rgba(239, 242, 238, .12);
+  --line-mid:rgba(239, 242, 238, .24);
+  --brass:#c2a775;
+  --brass-hi:#d9c294;
+  --brass-rgb:194, 167, 117;
+  --accent:#487a71;
+  --accent-rgb:72, 122, 113;
+  --ink:#121716;
+  --err:#db8476;
+  --frame:clamp(10px, 1.8vw, 20px);
+  --stage-h:min(45svh, 400px);
+  --col:520px;
+  --ease:cubic-bezier(.22, 1, .36, 1);
+  --font-display:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body:"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ---------- Gala Bomba (default): warm dark espresso, antique brass & muted crimson ---------- */
+:root[data-theme="firehouse"]{
+  --bg:#120e0d;
+  --bg-rgb:18, 14, 13;
+  --surface:#181312;
+  --surface-hover:#201917;
+  --sheet:rgba(18, 14, 13, .96);
+  --fg:#f3ebe0;
+  --muted:#b7a998;
+  --faint:#7c6d5f;
+  --line:rgba(243, 235, 224, .12);
+  --line-mid:rgba(243, 235, 224, .24);
+  --brass:#c5a56c;
+  --brass-hi:#dcc18f;
+  --brass-rgb:197, 165, 108;
+  --accent:#a53529;
+  --accent-rgb:165, 53, 41;
+  --ink:#17100e;
+  --err:#de8273;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg); scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--font-body);
+  font-weight:400;
+  font-size:15px;
+  line-height:1.58;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+  transition:background-color .4s ease, color .35s ease;
+}
+::selection{background:rgba(var(--brass-rgb), .28); color:var(--fg)}
+
+::-webkit-scrollbar{width:7px; height:7px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:rgba(var(--brass-rgb), .24); border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:rgba(var(--brass-rgb), .48)}
+
+/* ---------- clean architectural perimeter frame for the entire website ---------- */
+.site-frame{
+  position:fixed;
+  inset:var(--frame);
+  z-index:45;
+  pointer-events:none;
+  border:1px solid rgba(var(--brass-rgb), .32);
+  box-shadow:0 0 0 60px var(--bg);
+  transition:border-color .4s ease, box-shadow .4s ease;
+}
+.site-frame::before,
+.site-frame::after{
+  content:"";
+  position:absolute;
+  inset:5px;
+  pointer-events:none;
+  border:1px solid rgba(var(--brass-rgb), .08);
+}
+/* Crisp minimal corner ticks on the frame */
+.frame-corner{
+  position:absolute;
+  width:11px; height:11px;
+  border-color:var(--brass);
+  border-style:solid;
+  opacity:.78;
+}
+.frame-corner.tl{top:-1px; left:-1px; border-width:1.5px 0 0 1.5px}
+.frame-corner.tr{top:-1px; right:-1px; border-width:1.5px 1.5px 0 0}
+.frame-corner.bl{bottom:-1px; left:-1px; border-width:0 0 1.5px 1.5px}
+.frame-corner.br{bottom:-1px; right:-1px; border-width:0 1.5px 1.5px 0}
+
+/* Subtle static cotton-paper grain */
+.paper{
+  position:fixed; inset:var(--frame); z-index:2; pointer-events:none; opacity:.024;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:200px 200px;
+}
+
+/* ---------- media stage (#scene) — cleanly bounded inside the site frame ---------- */
+#scene{
+  position:fixed;
+  inset:var(--frame);
+  width:auto; height:auto;
+  z-index:0; overflow:hidden;
+  background:var(--bg);
+  transition:left .55s var(--ease), height .55s var(--ease), bottom .55s var(--ease);
+  --video-fade-t:clamp(22px, 6%, 54px);
+  --video-fade-r:clamp(20px, 5%, 48px);
+  --video-fade-b:clamp(44px, 12%, 110px);
+  --video-fade-l:clamp(20px, 5%, 48px);
+  --video-fade-b-end:0px;
+}
+/* At the door: keep the background video crisp and open with minimal edge falloff */
+html.at-door #scene::after{
+  opacity:.35;
+}
+#scene::after{
+  content:""; position:absolute; inset:0; z-index:3; pointer-events:none;
+  background-repeat:no-repeat;
+  background-image:
+    linear-gradient(180deg, rgba(var(--bg-rgb), .85) 0%, rgba(var(--bg-rgb), .35) 36%, rgba(var(--bg-rgb), 0) 100%),
+    linear-gradient(0deg,   rgba(var(--bg-rgb), .92) 0%, rgba(var(--bg-rgb), .42) 38%, rgba(var(--bg-rgb), 0) 100%),
+    linear-gradient(90deg,  rgba(var(--bg-rgb), .85) 0%, rgba(var(--bg-rgb), .32) 38%, rgba(var(--bg-rgb), 0) 100%),
+    linear-gradient(270deg, rgba(var(--bg-rgb), .85) 0%, rgba(var(--bg-rgb), .32) 38%, rgba(var(--bg-rgb), 0) 100%),
+    linear-gradient(0deg,   rgba(var(--bg-rgb), 1), rgba(var(--bg-rgb), 1));
+  background-position:
+    top left,
+    left bottom max(0px, calc(var(--video-fade-b-end) - 1px)),
+    top left,
+    top right,
+    bottom left;
+  background-size:
+    100% var(--video-fade-t),
+    100% var(--video-fade-b),
+    var(--video-fade-l) 100%,
+    var(--video-fade-r) 100%,
+    100% var(--video-fade-b-end);
+  transition:opacity .45s ease;
+}
+
+.stage-video{
+  position:absolute; inset:0; z-index:2; width:100%; height:100%;
+  object-fit:var(--video-fit, cover); object-position:var(--video-pos, center center);
+  opacity:0; transition:opacity var(--video-fade, 450ms) ease; pointer-events:none;
+  background:transparent;
+}
+.stage-video.is-active{opacity:1}
+.stage-image:not([src]){visibility:hidden}
+
+/* Quiet typographic fallback plate (ONLY visible when no video/image is loaded; hidden when door is open so door stays clean) */
+.stage-ambient{
+  position:absolute; inset:0; z-index:1; pointer-events:none;
+  display:grid; place-items:center; padding:28px;
+  opacity:0;
+  transition:opacity .5s var(--ease);
+}
+#scene.is-ambient .stage-ambient{opacity:1}
+html.at-door #scene.is-ambient .stage-ambient{opacity:0}
+
+.stage-showcase{
+  position:relative; z-index:2;
+  width:min(100%, 360px);
+  padding:24px 26px;
+  text-align:center;
+  display:grid; gap:8px; justify-items:center;
+  border-top:1px solid var(--line-mid);
+  border-bottom:1px solid var(--line-mid);
+  background:rgba(var(--bg-rgb), .52);
+}
+.stage-icon-wrap{
+  width:38px; height:38px;
+  display:grid; place-items:center;
+  color:var(--brass);
+  opacity:.85;
+  transition:opacity .25s ease;
+}
+.stage-icon-wrap svg{width:22px; height:22px; stroke:currentColor; fill:none; stroke-width:1.4; stroke-linecap:round; stroke-linejoin:round}
+.stage-badge{
+  font-family:var(--font-mono); font-size:.64rem; font-weight:500;
+  letter-spacing:.18em; text-transform:uppercase;
+  color:var(--brass);
+}
+.stage-heading{
+  margin:0;
+  font-family:var(--font-display); font-weight:500;
+  font-size:clamp(1.35rem, 3.2vw, 1.72rem); line-height:1.18;
+  color:var(--fg); text-wrap:balance;
+  transition:opacity .25s ease;
+}
+.stage-sub{
+  margin:0;
+  font-family:var(--font-display); font-style:italic; font-size:1rem; line-height:1.45;
+  color:var(--muted); max-width:30ch;
+  transition:opacity .25s ease;
+}
+.stage-showcase.is-swap .stage-heading,
+.stage-showcase.is-swap .stage-sub{opacity:.25}
+.stage-venue-tag{
+  margin-top:4px;
+  font-family:var(--font-mono); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--faint);
+}
+
+.stage-fallback{
+  position:absolute; bottom:14px; right:16px; z-index:4; pointer-events:none; opacity:0;
+}
+
+html:not(.at-door) #scene:not(.is-fullscreen){
+  bottom:auto;
+  height:calc(var(--stage-h) + 18px);
+  --video-fade-b:clamp(60px, 20%, 110px);
+  --video-fade-b-end:18px;
+}
+
+.vignette{
+  position:fixed; inset:var(--frame); z-index:1; pointer-events:none;
+  background:radial-gradient(120% 100% at 50% 45%, transparent 56%, rgba(0,0,0,.38));
+}
+.veil{position:fixed; inset:var(--frame); z-index:1; pointer-events:none; display:none}
+
+/* ---------- quiet top-right controls inside the frame ---------- */
+.top-controls{
+  position:fixed;
+  top:calc(var(--frame) + 12px);
+  right:calc(var(--frame) + 14px);
+  z-index:50;
+  display:flex; align-items:center; gap:8px;
+}
+.pill-btn{
+  display:inline-flex; align-items:center; gap:7px; min-height:32px; padding:0 12px;
+  font-family:var(--font-body); font-size:.64rem; font-weight:500;
+  letter-spacing:.13em; text-transform:uppercase;
+  color:var(--fg); background:rgba(var(--bg-rgb), .58);
+  border:1px solid var(--line-mid); border-radius:2px;
+  cursor:pointer; -webkit-tap-highlight-color:transparent;
+  transition:border-color .2s ease, background-color .2s ease, color .2s ease;
+}
+.pill-btn:hover{border-color:var(--brass); background:rgba(var(--bg-rgb), .82); color:var(--brass-hi)}
+.pill-btn[aria-pressed="true"]{border-color:var(--brass); color:var(--brass-hi)}
+.pill-btn:focus-visible{outline:1.5px solid var(--brass-hi); outline-offset:2px}
+.pill-btn .ic{font-size:.78rem; line-height:1}
+.theme-swatch{
+  width:7px; height:7px; border-radius:50%;
+  background:var(--accent); border:1px solid var(--brass);
+  flex:none;
+}
+
+/* ---------- typography (solid paper ink — no metallic gradients) ---------- */
+h1,h2,h3{
+  margin:0;
+  font-family:var(--font-display);
+  font-weight:500;
+  color:var(--fg);
+  line-height:1.08;
+  letter-spacing:-.01em;
+  text-wrap:balance;
+}
+
+/* ---------- the door: NO CARD, open over the background video ---------- */
+.door{
+  position:fixed;
+  inset:var(--frame);
+  z-index:30;
+  display:flex; flex-direction:column; justify-content:flex-end; align-items:center;
+  padding:56px clamp(20px, 5vw, 48px) clamp(28px, 5.5vh, 52px);
+  overflow-y:auto;
+  /* Light bottom cinematic scrim only — upper video stays clear and uncovered */
+  background:linear-gradient(
+    180deg,
+    rgba(var(--bg-rgb), .18) 0%,
+    rgba(var(--bg-rgb), .04) 36%,
+    rgba(var(--bg-rgb), .48) 68%,
+    rgba(var(--bg-rgb), .82) 100%
+  );
+  transition:opacity .55s var(--ease), visibility .55s;
+}
+.door.gone{opacity:0; visibility:hidden; pointer-events:none}
+.door.gone .door-card{transform:translateY(10px); opacity:0}
+.at-door .page{visibility:hidden}
+
+/* Completely open, cardless typographic layout over the video */
+.door-card{
+  position:relative;
+  width:min(100%, 560px);
+  padding:0;
+  display:grid; gap:14px; justify-items:center; text-align:center;
+  background:none;
+  border:0;
+  box-shadow:none;
+  transition:transform .5s var(--ease), opacity .45s ease;
+}
+
+.door-kicker{
+  font-family:var(--font-mono); font-size:.66rem; font-weight:500;
+  letter-spacing:.2em; text-transform:uppercase;
+  color:var(--brass-hi);
+  text-shadow:0 1px 12px rgba(0,0,0,.65);
+}
+
+.door h1{
+  font-size:clamp(2.1rem, 7.2vw, 3.2rem);
+  font-weight:500;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:#faf4eb;
+  padding-bottom:12px;
+  position:relative;
+  text-shadow:0 2px 22px rgba(0,0,0,.6);
+}
+.door h1::after{
+  content:""; position:absolute; bottom:0; left:50%; transform:translateX(-50%);
+  width:42px; height:1px; background:var(--brass);
+}
+
+#doorLead{
+  margin:0;
+  font-family:var(--font-display);
+  font-style:italic;
+  font-weight:400;
+  font-size:clamp(1.08rem, 3.3vw, 1.24rem);
+  line-height:1.48;
+  color:rgba(250, 244, 235, .94);
+  max-width:40ch;
+  text-shadow:0 1px 16px rgba(0,0,0,.72);
+}
+
+.door-entry{
+  width:100%; max-width:440px;
+  display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:center; gap:12px 14px;
+  margin-top:4px;
+}
+#nameField{flex:1 1 240px; min-width:0; text-align:center}
+.door input{
+  width:100%;
+  font-family:var(--font-body); font-size:.96rem; font-weight:400;
+  color:#faf4eb; text-align:center;
+  background:transparent;
+  border:0; border-bottom:1px solid rgba(250, 244, 235, .48);
+  padding:10px 6px 9px; border-radius:0;
+  text-shadow:0 1px 10px rgba(0,0,0,.6);
+  transition:border-color .25s ease;
+}
+.door input::placeholder{
+  color:rgba(250, 244, 235, .64); font-family:var(--font-display); font-style:italic; font-size:1.05rem;
+}
+.door input:focus{outline:none; border-bottom-color:var(--brass-hi)}
+.door input.missing{border-bottom-color:var(--err)}
+.door p.door-hint{
+  margin:8px 0 0; font-size:.84rem; font-family:var(--font-display); font-style:italic;
+  color:var(--err); text-shadow:0 1px 10px rgba(0,0,0,.75);
+}
+
+.door .facts{
+  width:100%;
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:6px 18px;
+  margin-top:6px; padding-top:14px;
+  border-top:1px solid rgba(250, 244, 235, .2);
+  font-size:.78rem; letter-spacing:.05em; color:rgba(250, 244, 235, .84);
+  text-shadow:0 1px 12px rgba(0,0,0,.72);
+}
+.fact-row{display:inline-flex; align-items:center; gap:6px}
+.fact-row svg{width:13px; height:13px; stroke:var(--brass-hi); fill:none; stroke-width:1.6; flex:none}
+.dress-pill{
+  display:inline-flex; align-items:center; gap:6px;
+  color:var(--brass-hi) !important; font-size:.75rem; font-weight:500; letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.dress{color:var(--brass-hi) !important; font-weight:500; letter-spacing:.04em}
+.door .actions{margin-top:0; justify-content:center}
+
+.door-card > *{animation:rise .55s var(--ease) both}
+.door-card > :nth-child(2){animation-delay:.05s}
+.door-card > :nth-child(3){animation-delay:.1s}
+.door-card > :nth-child(4){animation-delay:.15s}
+.door-card > :nth-child(5){animation-delay:.2s}
+@keyframes rise{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+
+/* ---------- main page (cleanly padded inside the perimeter frame) ---------- */
+.page{
+  position:relative; z-index:4; min-height:100vh;
+  padding:var(--frame);
+}
+.stage-space{height:var(--stage-h)}
+.col{
+  position:relative;
+  margin-top:-18px;
+  padding:26px 20px 44px;
+  background:var(--sheet);
+  border-top:1px solid var(--line-mid);
+  min-height:calc(100svh - var(--stage-h) - var(--frame) * 2 + 18px);
+}
+
+.guest-greet{
+  display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+  margin:0 0 10px; padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+}
+.guest-badge{
+  font-family:var(--font-display); font-style:italic; font-size:1.1rem; color:var(--brass-hi);
+}
+
+.col > .when{
+  margin:0 0 4px;
+  font-size:.72rem; font-weight:500; letter-spacing:.07em; text-transform:uppercase;
+  color:var(--muted);
+}
+.col > .when.dress{
+  margin-bottom:12px;
+  font-size:.71rem; letter-spacing:.07em; text-transform:uppercase;
+  color:var(--brass) !important;
+}
+.countdown{font-variant-numeric:tabular-nums; color:var(--fg)}
+
+/* Clean tabular countdown strip */
+.cd-strip{
+  display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
+  margin:12px 0 18px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.cd-box{
+  padding:9px 4px; text-align:center;
+  border-left:1px solid var(--line);
+}
+.cd-box:first-child{border-left:0}
+.cd-num{
+  display:block; font-family:var(--font-mono); font-weight:500;
+  font-size:1.06rem; line-height:1.15; color:var(--fg);
+  font-variant-numeric:tabular-nums;
+}
+.cd-lbl{
+  display:block; margin-top:2px;
+  font-size:.58rem; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--faint);
+}
+
+/* Clean editorial step tabs */
+.step-rule{
+  display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:8px;
+  margin:0 0 24px;
+  border-bottom:1px solid var(--line);
+}
+.step-tab{
+  appearance:none; background:none; border:0;
+  padding:8px 2px 10px;
+  display:flex; align-items:center; gap:7px;
+  font-family:var(--font-body); font-size:.66rem; font-weight:500;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--faint);
+  cursor:pointer; position:relative;
+  transition:color .22s ease;
+}
+.step-tab::after{
+  content:""; position:absolute; left:0; right:0; bottom:-1px; height:2px;
+  background:var(--accent); transform:scaleX(0); transform-origin:left;
+  transition:transform .32s var(--ease);
+}
+.step-tab .sn{
+  font-family:var(--font-mono); font-size:.64rem; color:var(--faint);
+  transition:color .22s ease;
+}
+.step-tab:hover{color:var(--muted)}
+.step-tab.is-done{color:var(--muted)}
+.step-tab.is-done .sn{color:var(--brass)}
+.step-tab.is-active{color:var(--fg)}
+.step-tab.is-active .sn{color:var(--brass-hi)}
+.step-tab.is-active::after{transform:scaleX(1)}
+
+.sec{display:none}
+.sec.on{display:block; animation:secIn .38s var(--ease) both}
+@keyframes secIn{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.sec h1{
+  font-size:clamp(1.95rem, 6.6vw, 2.55rem);
+  font-weight:500; letter-spacing:.06em; text-transform:uppercase;
+}
+.sec h2{
+  font-size:clamp(1.6rem, 5.4vw, 2.15rem);
+  font-weight:500; line-height:1.12;
+}
+#h-4{margin-bottom:8px}
+.lead{
+  margin:8px 0 0;
+  color:var(--muted);
+  font-family:var(--font-display); font-style:italic; font-weight:400;
+  font-size:1.06rem; line-height:1.48; max-width:42ch;
+}
+.lead + .lead{margin-top:3px; font-size:.96rem; color:var(--faint)}
+
+.item{
+  appearance:none; -webkit-appearance:none; background:none; border:0; border-radius:0;
+  width:100%; margin:0; text-align:left; color:var(--fg); font:inherit;
+  cursor:pointer; -webkit-tap-highlight-color:transparent;
+  position:relative;
+}
+.item:focus-visible{outline:1.5px solid var(--brass-hi); outline-offset:2px}
+
+/* ---------- section 1 & 2: printed editorial ledger (ATURCARA & MENU HIDANGAN) ---------- */
+#sec-1 .list,
+#sec-2 .list{
+  display:grid;
+  margin-top:18px;
+  border-top:1px solid var(--line-mid);
+  border-bottom:1px solid var(--line-mid);
+}
+#sec-1 .item,
+#sec-2 .item{
+  display:grid;
+  grid-template-columns:auto minmax(0, 1fr) auto;
+  column-gap:14px;
+  align-items:center;
+  padding:12px 10px 12px 12px;
+  border-top:1px solid var(--line);
+  cursor:pointer;
+  transition:background-color .22s ease;
+}
+#sec-1 .item:first-child,
+#sec-2 .item:first-child{border-top:0}
+#sec-1 .item::before,
+#sec-2 .item::before{
+  content:""; position:absolute; left:0; top:10px; bottom:10px; width:2px;
+  background:var(--accent); opacity:0; transition:opacity .22s ease;
+}
+#sec-1 .item::after,
+#sec-2 .item::after{
+  content:""; grid-column:3; grid-row:1;
+  width:6px; height:6px; margin-right:2px;
+  border-right:1.5px solid var(--faint);
+  border-bottom:1.5px solid var(--faint);
+  transform:rotate(-45deg);
+  transition:transform .26s var(--ease), border-color .22s ease;
+}
+#sec-1 .item .nm,
+#sec-2 .item .nm{
+  grid-column:1; grid-row:1;
+  font-family:var(--font-mono);
+  font-weight:500;
+  font-size:clamp(.96rem, 3.4vw, 1.08rem);
+  letter-spacing:.04em;
+  font-variant-numeric:tabular-nums;
+  color:var(--brass);
+  transition:color .22s ease;
+}
+#sec-1 .item .tag-brief,
+#sec-2 .item .tag-brief{
+  grid-column:2; grid-row:1;
+  font-size:.84rem; color:var(--muted);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  transition:opacity .2s ease;
+}
+#sec-1 .item .nt,
+#sec-2 .item .nt{
+  grid-column:1 / -1; grid-row:2;
+  font-family:var(--font-display);
+  font-weight:500;
+  font-size:1.1rem;
+  line-height:1.38;
+  color:var(--fg);
+  max-height:0; opacity:0; overflow:hidden; margin-top:0;
+  pointer-events:none;
+  transition:max-height .36s var(--ease), opacity .26s ease, margin-top .26s var(--ease);
+}
+#sec-1 .item .nt .human-note,
+#sec-2 .item .nt .human-note{
+  display:block; margin-top:4px;
+  font-family:var(--font-body); font-style:normal; font-size:.78rem; line-height:1.45;
+  color:var(--muted);
+}
+#sec-1 .item:hover,
+#sec-1 .item:focus-visible,
+#sec-1 .item.is-open,
+#sec-2 .item:hover,
+#sec-2 .item:focus-visible,
+#sec-2 .item.is-open{
+  background:rgba(243, 235, 224, .035);
+}
+#sec-1 .item:hover::before,
+#sec-1 .item:focus-visible::before,
+#sec-1 .item.is-open::before,
+#sec-2 .item:hover::before,
+#sec-2 .item:focus-visible::before,
+#sec-2 .item.is-open::before{opacity:1}
+#sec-1 .item:hover::after,
+#sec-1 .item:focus-visible::after,
+#sec-1 .item.is-open::after,
+#sec-2 .item:hover::after,
+#sec-2 .item:focus-visible::after,
+#sec-2 .item.is-open::after{
+  border-color:var(--brass-hi);
+  transform:translateY(-1px) rotate(45deg);
+}
+#sec-1 .item:hover .nm,
+#sec-1 .item:focus-visible .nm,
+#sec-1 .item.is-open .nm,
+#sec-2 .item:hover .nm,
+#sec-2 .item:focus-visible .nm,
+#sec-2 .item.is-open .nm{color:var(--brass-hi)}
+#sec-1 .item:hover .tag-brief,
+#sec-1 .item:focus-visible .tag-brief,
+#sec-1 .item.is-open .tag-brief,
+#sec-2 .item:hover .tag-brief,
+#sec-2 .item:focus-visible .tag-brief,
+#sec-2 .item.is-open .tag-brief{opacity:.3}
+#sec-1 .item:hover .nt,
+#sec-1 .item:focus-visible .nt,
+#sec-1 .item.is-open .nt,
+#sec-2 .item:hover .nt,
+#sec-2 .item:focus-visible .nt,
+#sec-2 .item.is-open .nt{
+  max-height:9em; opacity:1; margin-top:8px;
+}
+
+/* Course category divider rows inside Food Menu (#sec-2) */
+.menu-cat{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  padding:14px 10px 7px 12px;
+  border-top:1px solid var(--line-mid);
+  font-family:var(--font-mono); font-size:.6rem; font-weight:500;
+  letter-spacing:.17em; text-transform:uppercase;
+  color:var(--brass);
+}
+.menu-cat:first-child{border-top:0; padding-top:10px}
+.menu-cat .cat-count{color:var(--faint); letter-spacing:.12em}
+
+/* ---------- section 3: clean awards ledger ---------- */
+.mixgrid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  column-gap:20px;
+  margin-top:18px;
+  border-top:1px solid var(--line-mid);
+  border-bottom:1px solid var(--line-mid);
+}
+.mixgrid .item{
+  display:grid;
+  grid-template-columns:auto minmax(0, 1fr);
+  column-gap:11px;
+  align-items:baseline;
+  padding:12px 6px;
+  border-top:1px solid var(--line);
+  transition:background-color .2s ease;
+}
+.mixgrid .item:nth-child(1),
+.mixgrid .item:nth-child(2){border-top:0}
+.mixgrid .item:last-child:nth-child(odd){
+  grid-column:1 / -1;
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  padding:13px 8px;
+  border-top:1px solid var(--line-mid);
+}
+.mixgrid .item:last-child:nth-child(odd) .nm{
+  font-family:var(--font-display); font-weight:500; font-style:italic;
+  font-size:1.08rem; color:var(--brass-hi);
+}
+.mixgrid .nm{
+  font-family:var(--font-body); font-weight:400; font-size:.84rem; line-height:1.38;
+  color:rgba(243, 235, 224, .9);
+  transition:color .2s ease;
+}
+.dot{
+  width:7px; height:7px; border-radius:50%; flex:none;
+  position:relative; top:-1px;
+  background:var(--c);
+  opacity:.9;
+  transition:transform .2s ease;
+}
+.mixgrid .item:hover,
+.mixgrid .item:focus-visible,
+.mixgrid .item.is-selected{
+  background:rgba(243, 235, 224, .035);
+}
+.mixgrid .item:hover .nm,
+.mixgrid .item.is-selected .nm{color:var(--fg)}
+.mixgrid .item:hover .dot,
+.mixgrid .item.is-selected .dot{transform:scale(1.25)}
+
+.quip-box{
+  margin:16px 0 0; padding:6px 0 6px 14px;
+  border-left:2px solid var(--brass);
+  min-height:3.6em;
+  display:flex; flex-direction:column; justify-content:center;
+}
+.quip-label{
+  font-family:var(--font-mono); font-size:.6rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--brass); margin-bottom:2px;
+}
+.quip{
+  margin:0;
+  font-family:var(--font-display); font-style:italic;
+  font-size:1.05rem; line-height:1.42; color:var(--muted);
+  transition:color .24s ease;
+}
+.quip.is-visible{color:var(--fg)}
+
+/* ---------- section 4: expressing gratitude (PENGHARGAAN) ---------- */
+.gratitude-card{
+  margin-top:18px;
+  padding:20px 22px 18px;
+  border-radius:2px;
+  background:var(--surface);
+  border:1px solid rgba(var(--brass-rgb), .4);
+  animation:secIn .4s var(--ease) both;
+}
+.gratitude-top{
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+  padding-bottom:11px; border-bottom:1px dashed var(--line-mid);
+}
+.gratitude-org{
+  font-family:var(--font-mono); font-size:.6rem; letter-spacing:.15em; text-transform:uppercase;
+  color:var(--brass);
+}
+.gratitude-stamp{
+  font-family:var(--font-mono); font-size:.58rem; font-weight:500;
+  letter-spacing:.13em; text-transform:uppercase;
+  padding:2px 8px; border-radius:2px;
+  border:1px solid var(--brass); color:var(--brass-hi);
+}
+.gratitude-guest{
+  margin:14px 0 6px;
+  font-family:var(--font-display); font-size:1.58rem; font-weight:500; font-style:italic;
+  color:var(--fg); line-height:1.18;
+}
+.gratitude-body{
+  margin:0;
+  font-size:.86rem; line-height:1.68;
+  color:var(--muted);
+}
+.gratitude-body + .gratitude-body{margin-top:10px}
+.gratitude-quote{
+  margin:14px 0 0;
+  padding:8px 0 8px 14px;
+  border-left:2px solid var(--brass);
+  font-family:var(--font-display); font-style:italic;
+  font-size:1.06rem; line-height:1.45;
+  color:var(--brass-hi);
+}
+.gratitude-sign{
+  margin-top:16px; padding-top:12px;
+  border-top:1px solid var(--line);
+  display:grid; gap:2px;
+}
+.gratitude-sign span{
+  font-size:.72rem; font-style:italic; font-family:var(--font-display);
+  color:var(--muted);
+}
+.gratitude-sign strong{
+  font-family:var(--font-display); font-weight:500; font-size:1.12rem;
+  color:var(--fg); letter-spacing:.01em;
+}
+.gratitude-sign small{
+  font-family:var(--font-mono); font-size:.6rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--faint); margin-top:2px;
+}
+.gratitude-meta{
+  display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px 14px;
+  margin-top:14px; padding-top:12px;
+  border-top:1px dashed var(--line-mid);
+  font-size:.74rem; color:var(--muted);
+}
+.gratitude-meta span{display:block; font-size:.58rem; letter-spacing:.13em; text-transform:uppercase; color:var(--faint)}
+.gratitude-meta strong{color:var(--fg); font-weight:500}
+
+.small{
+  margin:16px 0 0; padding-top:14px;
+  border-top:1px solid var(--line);
+  font-size:.8rem; color:var(--muted);
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px;
+}
+
+/* ---------- flat tactile buttons & links ---------- */
+.actions{display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; margin-top:22px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:42px; padding:0 22px;
+  border:1px solid transparent; border-radius:2px; white-space:nowrap;
+  font-family:var(--font-body); font-weight:500;
+  font-size:.71rem; letter-spacing:.14em; text-transform:uppercase;
+  text-decoration:none; cursor:pointer; -webkit-tap-highlight-color:transparent;
+  transition:background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+.btn-primary{background:var(--brass); color:var(--ink); border-color:var(--brass)}
+.btn-primary:hover{background:var(--brass-hi); border-color:var(--brass-hi)}
+.btn-primary .arr{transition:transform .2s ease}
+.btn-primary:hover .arr{transform:translateX(3px)}
+.btn-ghost{background:transparent; color:var(--brass-hi); border-color:var(--line-mid)}
+.btn-ghost:hover{border-color:var(--brass); background:rgba(var(--brass-rgb), .08)}
+.btn-sm{min-height:36px; padding:0 14px; font-size:.66rem; letter-spacing:.12em}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.38; cursor:not-allowed}
+.btn:focus-visible{outline:1.5px solid var(--brass-hi); outline-offset:2px}
+
+.linkish{
+  appearance:none; background:none; border:0; padding:4px 0;
+  font-family:var(--font-body); font-size:.7rem; font-weight:500;
+  letter-spacing:.13em; text-transform:uppercase;
+  color:var(--muted); cursor:pointer;
+  text-decoration:underline; text-decoration-thickness:1px;
+  text-decoration-color:rgba(var(--brass-rgb), .45); text-underline-offset:4px;
+  transition:color .2s ease, text-decoration-color .2s ease;
+}
+.linkish:hover{color:var(--brass-hi); text-decoration-color:var(--brass-hi)}
+a.linkish{display:inline-block}
+#calLinks .linkish{color:var(--fg)}
+#calLinks .linkish:hover{color:var(--brass-hi)}
+
+p.where{
+  display:flex; align-items:center; flex-wrap:wrap; gap:6px 10px;
+  margin-top:24px; padding-top:14px;
+  border-top:1px solid var(--line);
+  font-size:.8rem; color:var(--muted);
+}
+p.where svg{width:13px; height:13px; stroke:var(--brass); fill:none; stroke-width:1.7}
+p.where .linkish{padding:0; font-size:.7rem; color:var(--brass-hi)}
+
+/* ---------- host back office (#host) ---------- */
+.host{position:fixed; inset:0; z-index:60; overflow:auto; background:var(--bg); padding:32px 16px 56px}
+.host-inner{
+  max-width:800px; margin:0 auto; display:grid; gap:16px;
+  padding:clamp(22px, 5vw, 36px);
+  background:var(--surface); border:1px solid var(--line-mid); border-radius:2px;
+}
+.host .label{
+  margin:0; font-family:var(--font-mono); font-size:.66rem; font-weight:500; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--brass);
+}
+.host h2{font-size:clamp(1.65rem, 5vw, 2.2rem)}
+.host h3{margin:14px 0 0; font-family:var(--font-display); font-weight:500; font-size:1.3rem; color:var(--fg)}
+.host input[type=password], .host textarea{
+  width:100%; font-family:var(--font-body); font-size:.94rem; color:var(--fg);
+  background:var(--bg); border:1px solid var(--line-mid); border-radius:2px; padding:10px 12px;
+}
+.host input[type=password]:focus, .host textarea:focus{outline:none; border-color:var(--brass)}
+.host textarea{min-height:120px; resize:vertical}
+.host .err{color:var(--err); margin:0; font-size:.9rem}
+.stats{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:10px}
+.stat{border:1px solid var(--line); border-radius:2px; padding:14px 12px; background:var(--bg)}
+.stat b{display:block; font-family:var(--font-display); font-weight:500; font-size:2rem; line-height:1.05; color:var(--fg); font-variant-numeric:tabular-nums}
+.stat span{font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.shop{list-style:none; margin:0; padding:0; display:grid}
+.shop li{display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:12px; padding:10px 0; border-top:1px solid var(--line); align-items:baseline}
+.shop li:last-child{border-bottom:1px solid var(--line)}
+.shop .why{display:block; font-size:.78rem; color:var(--muted)}
+.shop .qty{font-family:var(--font-mono); font-size:.86rem; color:var(--brass-hi); white-space:nowrap}
+.table-wrap{overflow-x:auto}
+table{width:100%; border-collapse:collapse; font-size:.86rem}
+th,td{text-align:left; padding:9px 12px 9px 0; border-top:1px solid var(--line); vertical-align:top}
+th{font-size:.64rem; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); border-top:0}
+td.no{color:var(--faint)}
+.host ul.links{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.host ul.links li{display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:10px; align-items:center; border-top:1px solid var(--line); padding-top:8px}
+.host code{font-family:var(--font-mono); font-size:.74rem; color:var(--muted); overflow-wrap:anywhere}
+.host .note{margin:0; font-size:.82rem; color:var(--muted)}
+
+/* ---------- responsive ---------- */
+@media (max-width:480px){
+  .mixgrid{grid-template-columns:1fr; column-gap:0}
+  .mixgrid .item:nth-child(2){border-top:1px solid var(--line)}
+  .mixgrid .item:last-child:nth-child(odd){grid-column:auto; justify-content:flex-start}
+  .step-rule{gap:4px}
+  .step-tab{justify-content:center; font-size:.6rem; letter-spacing:.05em; gap:4px}
+  .step-tab .sn{display:none}
+  .door-entry{flex-direction:column; align-items:stretch}
+  .door .actions .btn{width:100%}
+}
+@media (max-width:699px) and (max-height:740px){
+  :root{--stage-h:min(40svh, 320px)}
+  #sec-1 .item, #sec-2 .item{padding:10px 8px 10px 10px}
+}
+@media (max-width:699px){
+  .btn{padding:0 18px; font-size:.69rem}
+  .stats{gap:8px}
+  .stat b{font-size:1.6rem}
+}
+@media (min-width:900px), (min-width:700px) and (orientation:landscape){
+  #scene{
+    --video-fade-t:clamp(32px, 8%, 76px);
+    --video-fade-r:clamp(32px, 6%, 76px);
+    --video-fade-b:clamp(40px, 10%, 96px);
+    --video-fade-l:clamp(36px, 8%, 96px);
+    --video-fade-b-end:0px;
+  }
+  html:not(.at-door) #scene:not(.is-fullscreen){
+    left:calc(var(--col) + var(--frame) + clamp(24px, 3vw, 44px));
+    right:var(--frame);
+    top:var(--frame);
+    bottom:var(--frame);
+    height:auto;
+    --video-fade-l:clamp(72px, 14%, 140px);
+    --video-fade-b:clamp(40px, 10%, 96px);
+    --video-fade-b-end:0px;
+  }
+  .veil{
+    display:block;
+    background:linear-gradient(90deg, rgba(var(--bg-rgb), .96) 0, rgba(var(--bg-rgb), .78) var(--col), rgba(var(--bg-rgb), 0) calc(var(--col) + 150px));
+  }
+  html.at-door .veil{display:none}
+  .stage-space{display:none}
+  .page{
+    display:grid; grid-template-columns:minmax(0, var(--col)) 1fr;
+    min-height:100vh;
+    padding:var(--frame) calc(var(--frame) + clamp(24px, 3.5vw, 48px));
+  }
+  .col{
+    margin:0; padding:40px 32px 40px 0;
+    background:none; border-top:0;
+    border-right:1px solid var(--line);
+    min-height:calc(100vh - var(--frame) * 2);
+    display:flex; flex-direction:column; justify-content:center;
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important}
+}
+[hidden]{display:none !important}
+.firehouse-only{display:none}
+:root[data-theme="firehouse"] .firehouse-only{display:inline-flex}
+.col > .when.firehouse-only{display:none}
+:root[data-theme="firehouse"] .col > .when.firehouse-only{display:block}
+.vh{position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+</style>
+</head>
+<body>
+
+<div id="scene" class="video-stage is-ambient" aria-hidden="true">
+  <video class="stage-video" playsinline webkit-playsinline muted loop preload="auto"></video>
+  <video class="stage-video" playsinline webkit-playsinline muted loop preload="auto"></video>
+  <img class="stage-video stage-image" alt="" decoding="async">
+  <img class="stage-video stage-image" alt="" decoding="async">
+
+  <div class="stage-ambient" id="stageAmbient">
+    <div class="stage-showcase" id="stageShowcase">
+      <div class="stage-icon-wrap" id="stageIconWrap">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6 6.5.8-4.8 4.4 1.2 6.5L12 16.5 6.1 19.7l1.2-6.5L2.5 8.8 9 8z"/></svg>
+      </div>
+      <span class="stage-badge" id="stageBadge">ABPM WILAYAH SARAWAK</span>
+      <h3 class="stage-heading" id="stageHeading">Majlis Apresiasi 2026</h3>
+      <p class="stage-sub" id="stageSub">Meraikan jasa, keberanian dan kebersamaan seluruh warga akademi.</p>
+      <div class="stage-venue-tag">Hotel Pullman Kuching · 8 Jan 2027</div>
+    </div>
+  </div>
+
+  <div class="stage-fallback" id="stageFallback" hidden>
+    <div class="stage-fallback-inner">
+      <span class="stage-kicker" id="stageKicker">Majlis Apresiasi</span>
+      <strong class="stage-title" id="stageTitle">ABPM Wilayah Sarawak</strong>
+      <code class="stage-hint" id="stageHint">R2: videos/idle.mp4</code>
+    </div>
+  </div>
+</div>
+
+<div class="paper" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="veil" aria-hidden="true"></div>
+
+<!-- Clean architectural frame for the entire website -->
+<div class="site-frame" aria-hidden="true">
+  <span class="frame-corner tl"></span>
+  <span class="frame-corner tr"></span>
+  <span class="frame-corner bl"></span>
+  <span class="frame-corner br"></span>
+</div>
+
+<div class="top-controls">
+  <button class="pill-btn" id="themeToggle" type="button" title="Tukar suasana tema"><span class="theme-swatch" aria-hidden="true"></span><span class="tx">Gala Bomba</span></button>
+  <button class="pill-btn theme-toggle" id="soundToggle" type="button" aria-pressed="false" hidden><span class="ic" aria-hidden="true">🔇</span><span class="tx">Muted</span></button>
+</div>
+
+<!-- ==================== THE DOOR (OPEN OVER VIDEO, NO CARD) ==================== -->
+<div class="door" id="door" role="dialog" aria-modal="true" aria-labelledby="doorTitle">
+  <form class="door-card" id="doorForm" autocomplete="off">
+    <div class="door-kicker" id="doorGreeting">Jemputan Rasmi · ABPMWS 2026</div>
+    <h1 id="doorTitle">MAJLIS APRESIASI.</h1>
+    <p id="doorLead">Anda telah dijemput untuk menghadiri Majlis Apresiasi Akademi Bomba dan Penyelamat Malaysia Wilayah Sarawak 2026</p>
+
+    <div class="door-entry">
+      <div id="nameField">
+        <label class="vh" for="guestName">Nama anda</label>
+        <input id="guestName" name="guestName" type="text" maxlength="80" placeholder="Nama penuh atau panggilan mesra anda..." autocomplete="name" aria-describedby="nameHint">
+        <p class="door-hint" id="nameHint" role="alert" hidden>Eh, jangan malu-malu — masukkan nama anda dahulu sebelum melangkah masuk.</p>
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" type="submit" id="enterBtn"><span>Seterusnya.</span><span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div class="fact-row">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span data-fill="when"></span>
+      </div>
+      <div class="fact-row">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+        <span data-fill="place"></span>
+      </div>
+      <div class="firehouse-only dress-pill">
+        <span>DRESS CODE: CEO Syarikat</span>
+      </div>
+    </div>
+  </form>
+</div>
+
+<!-- ==================== MAIN PROGRAMME ==================== -->
+<main class="page">
+  <div class="stage-space" aria-hidden="true"></div>
+  <div class="col" id="col">
+    <div class="guest-greet">
+      <span class="guest-badge" id="guestWelcome">Salam Apresiasi</span>
+      <span class="when" style="margin:0"><span class="countdown" id="countdown">tidak lama lagi</span></span>
+    </div>
+
+    <p class="when"><span data-fill="day"></span> · <span data-fill="place"></span></p>
+    <p class="when firehouse-only dress">Dress code: CEO Syarikat.</p>
+
+    <div class="cd-strip" id="cdStrip" aria-label="Kiraan detik majlis">
+      <div class="cd-box"><span class="cd-num" id="cdD">--</span><span class="cd-lbl">Hari</span></div>
+      <div class="cd-box"><span class="cd-num" id="cdH">--</span><span class="cd-lbl">Jam</span></div>
+      <div class="cd-box"><span class="cd-num" id="cdM">--</span><span class="cd-lbl">Minit</span></div>
+      <div class="cd-box" id="cdSBox"><span class="cd-num" id="cdS">--</span><span class="cd-lbl">Saat</span></div>
+    </div>
+
+    <div class="step-rule" role="tablist" aria-label="Langkah jemputan">
+      <button class="step-tab is-active" type="button" data-go="1" role="tab" aria-selected="true"><span class="sn">01</span><span>Aturcara</span></button>
+      <button class="step-tab" type="button" data-go="2" role="tab" aria-selected="false"><span class="sn">02</span><span>Menu</span></button>
+      <button class="step-tab" type="button" data-go="3" role="tab" aria-selected="false"><span class="sn">03</span><span>Anugerah</span></button>
+      <button class="step-tab" type="button" data-go="4" role="tab" aria-selected="false"><span class="sn">04</span><span>Penghargaan</span></button>
+    </div>
+
+    <section class="sec on" id="sec-1" aria-labelledby="h-1">
+      <div class="sec-head">
+        <h1 id="h-1">ATURCARA</h1>
+        <button class="linkish" type="button" id="toggleAllSlots">Buka semua</button>
+      </div>
+      <p class="lead">Satu malam penuh penghargaan untuk meraikan keringat, dedikasi dan kebersamaan warga ABPM Wilayah Sarawak.</p>
+      <p class="lead">Sentuh atau halakan kursor pada setiap masa untuk melihat butiran perjalanan majlis.</p>
+
+      <div class="list" role="list" aria-label="Aturcara majlis">
+        <div class="item is-display" role="listitem" data-spirit="coldbrew">
+          <span class="nm">19:30</span>
+          <span class="tag-brief">Ketibaan Pegawai &amp; Kakitangan</span>
+          <span class="nt">Ketibaan Pegawai dan Kakitangan ABPM Wilayah Sarawak<span class="human-note">Pintu dewan dibuka — sempat beramah mesra dan bergambar kenangan di ruang legar Hotel Pullman.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="chai">
+          <span class="nm">19:45</span>
+          <span class="tag-brief">Ketibaan Komandan ABPMWS</span>
+          <span class="nt">Ketibaan Komandan ABPM Wilayah Sarawak<span class="human-note">Menyambut ketibaan Tuan Komandan bersama barisan kepimpinan akademi.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="citrus">
+          <span class="nm">19:50</span>
+          <span class="tag-brief">Tayangan Montaj</span>
+          <span class="nt">Tayangan Montaj<span class="human-note">Imbauan momen manis, latihan dan kejayaan warga ABPM Wilayah Sarawak sepanjang tahun 2026.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="siren">
+          <span class="nm">20:00</span>
+          <span class="tag-brief">Jamuan Makan</span>
+          <span class="nt">Jamuan Makan<span class="human-note">Hidangan istimewa menanti — malam ini kita santai menikmati sajian tanpa bunyi siren kecemasan.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="ember">
+          <span class="nm">20:20</span>
+          <span class="tag-brief">Ucapan Pengerusi Kelab Rekreasi</span>
+          <span class="nt">Ucapan Pengerusi Kelab Rekreasi ABPM Wilayah Sarawak<span class="human-note">Sepatah dua kata penuh mesra mewakili keluarga besar Kelab Rekreasi ABPMWS.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="matcha">
+          <span class="nm">20:20</span>
+          <span class="tag-brief">Ucapan Komandan ABPMWS</span>
+          <span class="nt">Ucapan Komandan ABPM Wilayah Sarawak<span class="human-note">Amanat penghargaan dan pembakar semangat melangkah ke lembaran baharu bersama.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="mocha">
+          <span class="nm">20:30</span>
+          <span class="tag-brief">Penyampaian Anugerah Pentadbiran</span>
+          <span class="nt">Penyampaian Anugerah Pentadbiran 2026<span class="human-note">Detik kemuncak malam — tepukan paling gemuruh buat penerima anugerah dan cenderahati!</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-spirit="none">
+          <span class="nm">23:00</span>
+          <span class="tag-brief">Majlis Bersurai</span>
+          <span class="nt">Majlis Bersurai<span class="human-note">Pulang membawa senyuman, foto penuh kenangan dan semangat baharu. Hati-hati di jalan raya!</span></span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="next-1" data-go="2"><span>Seterusnya.</span><span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-2" aria-labelledby="h-2">
+      <div class="sec-head">
+        <h1 id="h-2">MENU HIDANGAN</h1>
+        <button class="linkish" type="button" id="toggleAllMenu">Buka semua</button>
+      </div>
+      <p class="lead">Sajian istimewa Hotel Pullman Kuching buat santapan warga ABPM Wilayah Sarawak malam ini.</p>
+      <p class="lead">Sentuh atau halakan kursor pada setiap hidangan untuk melihat gambar dan butiran sajian. Gambar sekadar rujukan sahaja — ini adalah gambaran bagaimana rupa makanan ini nanti.</p>
+
+      <!--
+        PANDUAN GAMBAR MENU:
+        Letakkan gambar hidangan di dalam folder `images/` (atau bucket R2) dengan nama fail lalai
+        seperti ditetapkan dalam `bar.js` (VIDEO_CONFIG.menu):
+          - images/appetizer-1.jpg, images/appetizer-2.jpg
+          - images/soup-1.jpg
+          - images/hot-1.jpg ... images/hot-6.jpg
+          - images/dessert-1.jpg
+        Atau letakkan terus pautan / laluan gambar pada atribut `data-img=""` bagi setiap item di bawah.
+      -->
+      <div class="list" role="list" aria-label="Menu hidangan majlis">
+        <div class="menu-cat" role="presentation"><span>Pembuka Selera · Appetizer</span><span class="cat-count">01 Sajian</span></div>
+        <div class="item is-display" role="listitem" data-food="appetizer1" data-cat="Pembuka Selera · Appetizer" data-img="">
+          <span class="nm">01</span>
+          <span class="tag-brief">Four Hot & Cold Combination</span>
+          <span class="nt">Four Hot & Cold Combination<span class="human-note">Hidangan pembuka selera istimewa yang menggabungkan empat pilihan sajian panas yang rangup dan hidangan sejuk yang menyegarkan dalam satu pinggan.</span></span>
+        </div>
+
+        <div class="menu-cat" role="presentation"><span>Sup · Soup</span><span class="cat-count">01 Sajian</span></div>
+        <div class="item is-display" role="listitem" data-food="soup1" data-cat="Sup · Soup" data-img="">
+          <span class="nm">02</span>
+          <span class="tag-brief">Seafood Soup with Baby Abalone</span>
+          <span class="nt">Seafood Soup with Baby Abalone<span class="human-note">Sup makanan laut yang kaya dengan rasa manis semula jadi, dimasak sempurna bersama abalon mini yang lembut dan aneka hasil laut segar.</span></span>
+        </div>
+
+        <div class="menu-cat" role="presentation"><span>Hidangan Utama · Hot Items</span><span class="cat-count">05 Sajian</span></div>
+        <div class="item is-display" role="listitem" data-food="hot1" data-cat="Hidangan Utama · Hot Item" data-img="">
+          <span class="nm">03</span>
+          <span class="tag-brief">Steamed Grouper with Nyonya Sauce</span>
+          <span class="nt">Steamed Grouper with Nyonya Sauce<span class="human-note">Ikan kerapu segar yang dikukus lembut dan disiram dengan sos Nyonya asli yang kaya dengan gabungan rasa masam, pedas, dan beraroma.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-food="hot2" data-cat="Hidangan Utama · Hot Item" data-img="">
+          <span class="nm">04</span>
+          <span class="tag-brief">Steamed Chicken with Chinese Herbs and Chestnut</span>
+          <span class="nt">Steamed Chicken with Chinese Herbs and Chestnut<span class="human-note">Ayam yang dikukus lembut bersama ramuan herba Cina yang harum dan buah berangan manis, menghasilkan hidangan yang berkhasiat serta menyelerakan.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-food="hot3" data-cat="Hidangan Utama · Hot Item" data-img="">
+          <span class="nm">05</span>
+          <span class="tag-brief">Crispy Fried Live Prawn in Salt & Pepper</span>
+          <span class="nt">Crispy Fried Live Prawn in Salt & Pepper<span class="human-note">Udang hidup segar yang digoreng rangup sempurna dan disaluti perasa garam serta lada yang harum dan menyelerakan.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-food="hot4" data-cat="Hidangan Utama · Hot Item" data-img="">
+          <span class="nm">06</span>
+          <span class="tag-brief">Braised Mixed Vegetable with Chef Handmade Sauce</span>
+          <span class="nt">Braised Mixed Vegetable with Chef Handmade Sauce<span class="human-note">Aneka sayur-sayuran segar yang direneh sempurna bersama sos istimewa buatan sendiri chef yang kaya dengan rasa dan menyelerakan.</span></span>
+        </div>
+        <div class="item is-display" role="listitem" data-food="hot5" data-cat="Hidangan Utama · Hot Item" data-img="">
+          <span class="nm">07</span>
+          <span class="tag-brief">Treasure Lotus Leaf Rice with Smoked Duck</span>
+          <span class="nt">Treasure Lotus Leaf Rice with Smoked Duck<span class="human-note">Nasi wangi yang dikukus sempurna di dalam daun teratai bersama hirisan itik salai yang lembut serta aneka ramuan istimewa yang kaya dengan aroma.</span></span>
+        </div>
+
+        <div class="menu-cat" role="presentation"><span>Pencuci Mulut · Dessert</span><span class="cat-count">01 Sajian</span></div>
+        <div class="item is-display" role="listitem" data-food="dessert1" data-cat="Pencuci Mulut · Dessert" data-img="">
+          <span class="nm">08</span>
+          <span class="tag-brief">Sago Pearl with Vanilla Ice Cream</span>
+          <span class="nt">Sago Pearl with Vanilla Ice Cream<span class="human-note">Pencuci mulut yang menyegarkan dengan gabungan biji sagu yang lembut dan kenyal bersama aiskrim vanila yang berkrim serta manis.</span></span>
+        </div>
+
+        <div class="menu-cat" role="presentation"><span>Minuman · Drinks</span><span class="cat-count">01 Sajian</span></div>
+        <div class="item is-display" role="listitem" data-food="drink1" data-cat="Minuman · Drinks" data-img="">
+          <span class="nm">09</span>
+          <span class="tag-brief">Chinese Tea & Soft Drinks</span>
+          <span class="nt">Chinese Tea & Soft Drinks<span class="human-note">Pilihan teh Cina panas yang harum dan menenangkan serta aneka minuman ringan yang sejuk dan menyegarkan untuk melengkapkan hidangan anda.</span></span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="next-2" data-go="3"><span>Seterusnya.</span><span class="arr" aria-hidden="true">→</span></button>
+        <button class="linkish" type="button" data-go="1">Kembali.</button>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-3" aria-labelledby="h-3">
+      <h2 id="h-3">Penyampaian Anugerah Pentadbiran 2026.</h2>
+      <p class="lead">Sembilan detik penghormatan buat wira-wira di sebalik tabir — sentuh atau halakan kursor pada setiap kategori.</p>
+
+      <div class="mixgrid" role="list" aria-label="Senarai Anugerah Pentadbiran 2026">
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="cola" style="--c:#c46a34"><span class="dot"></span><span class="nm">Zon EKSA Terbaik 2026</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="lime" style="--c:#e4c76b"><span class="dot"></span><span class="nm">Tangan Emas</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="orange" style="--c:#ef7413"><span class="dot"></span><span class="nm">Video Jubli Emas JBPM</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="mango" style="--c:#f2ae1c"><span class="dot"></span><span class="nm">Pencapaian SLDT Tahun 2026</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="grape" style="--c:#9b6bd4"><span class="dot"></span><span class="nm">CEO Terbaik Lelaki dan Wanita</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="tonic" style="--c:#88c5e8"><span class="dot"></span><span class="nm">Cenderahati Hari Kelahiran Pegawai Tahun 2026</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="soda" style="--c:#dfe9f0"><span class="dot"></span><span class="nm">Penyampaian Cenderahati kepada semua pegawai ABPM Wilayah Sarawak</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="ginger" style="--c:#dfa443"><span class="dot"></span><span class="nm">Outstanding Performance Sepanjang Tahun 2026</span></div>
+        <div class="item is-display" role="listitem" tabindex="0" data-mixer="cranberry" style="--c:#d93b4f"><span class="dot"></span><span class="nm">Sesi Bergambar</span></div>
+      </div>
+
+      <div class="quip-box">
+        <span class="quip-label" id="quipLabel">Sorotan Anugerah</span>
+        <p class="quip" id="quip2" aria-live="polite">Pilih mana-mana anugerah di atas untuk membaca catatan penghargaannya.</p>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="next-3" data-go="4"><span>Seterusnya.</span><span class="arr" aria-hidden="true">→</span></button>
+        <button class="linkish" type="button" data-go="2">Kembali.</button>
+      </div>
+    </section>
+
+    <section class="sec" id="sec-4" aria-labelledby="h-4">
+      <h2 id="h-4">Terima Kasih</h2>
+      <p class="lead">Setinggi-tinggi penghargaan dan terima kasih atas jasa, dedikasi serta kebersamaan warga ABPM Wilayah Sarawak.</p>
+
+      <div class="gratitude-card">
+        <div class="gratitude-top">
+          <span class="gratitude-org">UCAPAN PENGHARGAAN · ABPMWS 2026</span>
+          <span class="gratitude-stamp">SETULUS HATI</span>
+        </div>
+
+        <div class="gratitude-guest" id="gratitudeGuest">Buat Tetamu Kehormat,</div>
+
+        <p class="gratitude-body">
+          Dengan penuh rasa hormat dan kesyukuran, kami merakamkan setinggi-tinggi ucapan terima kasih atas segala pengorbanan, keringat, komitmen serta semangat berpasukan yang telah dicurahkan sepanjang tahun 2026.
+        </p>
+        <p class="gratitude-body">
+          Kesudian tuan/puan meluangkan masa untuk bersama-sama memeriahkan Majlis Apresiasi ini amat bermakna buat seluruh keluarga besar Akademi Bomba dan Penyelamat Malaysia Wilayah Sarawak. Semoga ikatan ukhuwah ini terus erat dan menjadi pemangkin kecemerlangan pada tahun mendatang.
+        </p>
+
+        <blockquote class="gratitude-quote">
+          &ldquo;Setiap keringat yang dicurahkan dan setiap langkah bersama menjadikan kita lebih kuat — terima kasih kerana menjadi sebahagian daripada perjalanan ABPM Wilayah Sarawak.&rdquo;
+        </blockquote>
+
+        <div class="gratitude-sign">
+          <span>Dengan ingatan tulus ikhlas,</span>
+          <strong>Komandan &amp; Seluruh Warga ABPM Wilayah Sarawak</strong>
+          <small>Kelab Rekreasi ABPMWS · Majlis Apresiasi 2026</small>
+        </div>
+
+        <div class="gratitude-meta">
+          <div><span>Tarikh &amp; Masa</span><strong id="gratitudeWhen">Jumaat, 8 Januari 2027 · 20:00</strong></div>
+          <div><span>Lokasi</span><strong id="gratitudePlace">Hotel Pullman Kuching</strong></div>
+          <div><span>DRESS CODE</span><strong>CEO Syarikat</strong></div>
+          <div><span>Pintu Dibuka</span><strong>19:30 Malam</strong></div>
+        </div>
+      </div>
+
+      <p class="small" id="calLinks">
+        <span>Simpan ke kalendar:</span>
+        <a class="linkish" id="calGoogle" target="_blank" rel="noopener" href="#">Google</a>
+        <span aria-hidden="true">·</span>
+        <a class="linkish" id="calIcs" download="majlis-apresiasi-abpmws.ics" href="#">Apple / Outlook</a>
+        <span aria-hidden="true">·</span>
+        <button class="linkish" type="button" id="shareInviteBtn">Kongsi pautan</button>
+      </p>
+
+      <div class="actions">
+        <button class="linkish" type="button" data-go="3">Kembali ke anugerah.</button>
+        <button class="linkish" type="button" data-go="door">Kembali ke muka utama.</button>
+      </div>
+    </section>
+
+    <p class="where">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+      <span data-fill="place"></span>
+      <span aria-hidden="true">·</span>
+      <a class="linkish" id="mapLink" target="_blank" rel="noopener" href="#">TUNJUKKAN LOKASI</a>
+    </p>
+  </div>
+  <div aria-hidden="true"></div>
+</main>
+
+<!-- ==================== HOST BACK OFFICE (#host) ==================== -->
+<div class="host" id="host" hidden>
+  <div class="host-inner">
+    <p class="label">Bilik Gerakan Urusetia · ABPMWS</p>
+    <h2>Senarai Kehadiran Tetamu</h2>
+
+    <form id="hostLogin" class="actions" style="margin-top:0">
+      <label class="vh" for="hostKey">Kata laluan urusetia</label>
+      <input id="hostKey" type="password" placeholder="Kata laluan urusetia" autocomplete="current-password" style="flex:1 1 220px">
+      <button class="btn btn-primary" type="submit">Buka Rekod</button>
+    </form>
+    <p class="err" id="hostErr" hidden></p>
+
+    <div id="hostData" hidden>
+      <div class="stats">
+        <div class="stat"><b id="stYes">0</b><span>Hadir</span></div>
+        <div class="stat"><b id="stNo">0</b><span>Tidak hadir</span></div>
+        <div class="stat"><b id="stSent">0</b><span>Dengan ucapan</span></div>
+      </div>
+      <h3>Ringkasan Urusetia</h3>
+      <p class="note" id="shopNote"></p>
+      <ul class="shop" id="shop"></ul>
+      <h3>Senarai Nama</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Tetamu</th><th>Kehadiran</th><th>Pilihan</th><th>Ucapan / Nota</th><th>WhatsApp</th><th>Masa</th></tr></thead>
+        <tbody id="orders"></tbody>
+      </table></div>
+      <div class="actions"><button class="btn btn-ghost" type="button" id="hostRefresh">Muat semula</button><button class="linkish" type="button" id="hostCsv">Muat turun CSV</button></div>
+    </div>
+
+    <h3>Pautan Peribadi Tetamu</h3>
+    <p class="note">Satu nama setiap baris. Setiap tetamu akan menerima pautan khas dengan nama mereka tertera terus di pintu jemputan.</p>
+    <textarea id="hostNames" aria-label="Nama tetamu" placeholder="Tuan Komandan&#10;Encik Ahmad Faizal&#10;Puan Nurul Hidayah"></textarea>
+    <div class="actions" style="margin-top:0"><button class="btn btn-primary" type="button" id="hostMake">Jana pautan</button><button class="btn btn-ghost" type="button" id="hostCopyAll" disabled>Salin semua</button></div>
+    <ul class="links" id="hostList"></ul>
+    <a class="linkish" href="#" id="hostClose">Kembali ke jemputan</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var PARTY = {
+    host: "ABPM",
+    age: null,
+    day: "2027-01-08",
+    dayLabel: "Jumaat, 8 Januari 2027",
+    dayShort: "Jumaat",
+    time: "20:00",
+    place: "Hotel Pullman Kuching",
+    mapQuery: "Pullman Kuching",
+    timeZone: "Asia/Kuala_Lumpur",
+    title: "Majlis Apresiasi Akademi Bomba dan Penyelamat Malaysia Wilayah Sarawak",
+    hours: 3
+  };
+
+  var SPIRITS = {
+    coldbrew:{label:"Cold Brew", word:"cold brew"}, chai:{label:"Spiced Chai", word:"spiced chai"},
+    citrus:{label:"Citrus Spritz", word:"citrus spritz"}, siren:{label:"Red Siren", word:"Red Siren"},
+    ember:{label:"Ember Ginger", word:"ember ginger"}, matcha:{label:"Matcha Rescue", word:"matcha rescue"},
+    mocha:{label:"Smoky Mocha", word:"smoky mocha"}
+  };
+  var MIXERS = {
+    cola:{short:"cola", word:"cola"}, lime:{short:"lemon-lime", word:"lemon-lime soda"},
+    orange:{short:"orange", word:"orange soda"}, mango:{short:"mango", word:"mango soda"}, grape:{short:"grape", word:"grape soda"},
+    tonic:{short:"tonic", word:"tonic water"}, soda:{short:"sparkling water", word:"sparkling water"}, ginger:{short:"ginger ale", word:"ginger ale"},
+    cranberry:{short:"cranberry", word:"cranberry juice"}
+  };
+
+  var QUIP2 = {
+    cola:"Bukan sekadar kemas di mata — bukti disiplin, keselesaan dan semangat berpasukan yang jadi contoh semua.",
+    lime:"Sentuhan halus, hasil luar biasa. Bila kerja dibuat dengan hati, hasilnya sentiasa bersinar.",
+    orange:"Merakam sejarah dan kebanggaan 50 tahun Jabatan Bomba dan Penyelamat Malaysia dalam satu bingkai penuh makna.",
+    mango:"Komitmen latihan dan pembangunan diri tanpa henti — mantap di bilik kuliah, tangkas di lapangan.",
+    grape:"Malam ini kita sarung gaya korporat paling bergaya! Siapa paling menyerlah ala CEO Syarikat?",
+    tonic:"Kerana setiap warga yang meraikan usia baharu tahun ini sentiasa dekat di hati keluarga ABPMWS.",
+    soda:"Tiada yang tertinggal — tanda ingatan tulus buat seluruh warga akademi yang memerah keringat bersama.",
+    ginger:"Untuk mereka yang sentiasa melangkaui jangkaan — tenang dalam tekanan, cemerlang dalam tindakan.",
+    cranberry:"Senyum paling manis, susun barisan paling segak — kenangan malam ini kita abadikan bersama."
+  };
+
+  var AWARD_TITLES = {
+    cola:"Zon EKSA Terbaik 2026",
+    lime:"Tangan Emas",
+    orange:"Video Jubli Emas JBPM",
+    mango:"Pencapaian SLDT Tahun 2026",
+    grape:"CEO Terbaik Lelaki dan Wanita",
+    tonic:"Cenderahati Hari Kelahiran Pegawai 2026",
+    soda:"Cenderahati Semua Pegawai ABPMWS",
+    ginger:"Outstanding Performance 2026",
+    cranberry:"Sesi Bergambar Kenangan"
+  };
+
+  var STAGE_ICONS = {
+    crest:'<svg viewBox="0 0 24 24"><path d="M12 2l2.8 5.6 6.2.9-4.5 4.3 1.1 6.2L12 16l-5.6 3 1.1-6.2L3 8.5l6.2-.9z"/></svg>',
+    arrival:'<svg viewBox="0 0 24 24"><path d="M4 20V9a8 8 0 0 1 16 0v11"/><path d="M2 20h20M9 20v-5a3 3 0 0 1 6 0v5"/></svg>',
+    salute:'<svg viewBox="0 0 24 24"><polygon points="12 2 14.9 8.6 22 9.3 16.6 14 18.2 21 12 17.3 5.8 21 7.4 14 2 9.3 9.1 8.6 12 2"/></svg>',
+    film:'<svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M17 4v16M2 8h5M2 16h5M17 8h5M17 16h5M10 9.5l5 2.5-5 2.5z"/></svg>',
+    dining:'<svg viewBox="0 0 24 24"><path d="M4 17h16M5 17a7 7 0 0 1 14 0"/><path d="M12 10V7M10 7h4M2 20h20"/></svg>',
+    speech:'<svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg>',
+    trophy:'<svg viewBox="0 0 24 24"><path d="M6 4h12v5a6 6 0 0 1-12 0V4z"/><path d="M6 6H3v2a3 3 0 0 0 3 3M18 6h3v2a3 3 0 0 1-3 3M12 15v5M8 20h8"/></svg>',
+    farewell:'<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/><path d="M17 4v3M15.5 5.5h3"/></svg>',
+    camera:'<svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>',
+    gift:'<svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M12 8H8.5a2.5 2.5 0 1 1 0-5C11 3 12 8 12 8zM12 8h3.5a2.5 2.5 0 1 0 0-5C13 3 12 8 12 8z"/></svg>',
+    check:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.3 2.3 4.8-5.2"/></svg>',
+    heart:'<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C.9 8.1 3.3 4.5 6.8 4.5c2 0 3.7 1 5.2 2.7 1.5-1.7 3.2-2.7 5.2-2.7 3.5 0 5.9 3.6 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>'
+  };
+
+  var SCHEDULE_STAGE = {
+    coldbrew:{badge:"19:30 MALAM", title:"Ketibaan Warga ABPMWS", sub:"Karpet merah menanti — sempat bergambar & bersalaman di ruang legar Hotel Pullman.", icon:"arrival"},
+    chai:{badge:"19:45 MALAM", title:"Ketibaan Tuan Komandan", sub:"Penghormatan menyambut ketibaan Komandan ABPM Wilayah Sarawak.", icon:"salute"},
+    citrus:{badge:"19:50 MALAM", title:"Tayangan Montaj 2026", sub:"Layar kenangan menghimpunkan detik suka duka dan kejayaan sepanjang tahun.", icon:"film"},
+    siren:{badge:"20:00 MALAM", title:"Jamuan Makan Malam", sub:"Hidangan istimewa Hotel Pullman Kuching buat seluruh keluarga besar akademi.", icon:"dining"},
+    ember:{badge:"20:20 MALAM", title:"Ucapan Pengerusi Kelab", sub:"Bingkisan kata daripada Pengerusi Kelab Rekreasi ABPM Wilayah Sarawak.", icon:"speech"},
+    matcha:{badge:"20:20 MALAM", title:"Ucapan Tuan Komandan", sub:"Amanat penghargaan dan aspirasi bersama buat warga akademi tercinta.", icon:"salute"},
+    mocha:{badge:"20:30 MALAM", title:"Penyampaian Anugerah 2026", sub:"Meraikan kecemerlangan, kreativiti dan dedikasi luar biasa warga ABPMWS.", icon:"trophy"},
+    none:{badge:"23:00 MALAM", title:"Majlis Bersurai", sub:"Semoga kenangan malam ini kekal mekar. Selamat pulang buat semua tetamu.", icon:"farewell"}
+  };
+
+  var AWARD_STAGE_ICONS = {
+    cola:"crest", lime:"trophy", orange:"film", mango:"salute",
+    grape:"salute", tonic:"gift", soda:"gift", ginger:"trophy", cranberry:"camera"
+  };
+
+  var state = {spirit:null, food:null, serve:null, rsvp:null, name:"", song:""};
+  var BAR = window.BAR = {state:state, hover:{spirit:null, food:null, serve:null, rsvp:null}, step:1, onChange:null, onRsvp:null, entered:false, onEnter:null};
+  function $(s){ return document.querySelector(s); }
+  function $$(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function cap1(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+  function an(w){ return (/^[aeiou]/i.test(w) ? "an " : "a ") + w; }
+  function store(k, v){ try{ if(v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); }catch(e){ return null; } }
+  var wideQuery = window.matchMedia ? matchMedia("(min-width:900px), (min-width:700px) and (orientation:landscape)") : {matches:true};
+  var reduceMotion = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+  var themeBtn = $("#themeToggle");
+  function syncThemeUI(){
+    var isFire = document.documentElement.dataset.theme !== "classic";
+    if(!themeBtn) return;
+    themeBtn.querySelector(".tx").textContent = isFire ? "Gala Bomba" : "Malam Santai";
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if(meta) meta.setAttribute("content", isFire ? "#120e0d" : "#0f1515");
+  }
+  if(themeBtn){
+    themeBtn.addEventListener("click", function(){
+      var next = document.documentElement.dataset.theme === "classic" ? "firehouse" : "classic";
+      document.documentElement.dataset.theme = next;
+      store("abpm-theme", next);
+      syncThemeUI();
+      updateStageAmbient();
+    });
+    syncThemeUI();
+  }
+
+  function malayGreeting(){
+    try{
+      var h = Number(new Intl.DateTimeFormat("en-GB", {timeZone:PARTY.timeZone, hour:"2-digit", hour12:false}).format(new Date()));
+      if(h >= 5 && h < 12) return "Selamat Pagi";
+      if(h >= 12 && h < 15) return "Selamat Tengah Hari";
+      if(h >= 15 && h < 19) return "Selamat Petang";
+      return "Selamat Malam";
+    }catch(e){ return "Salam Sejahtera"; }
+  }
+  var greetEl = $("#doorGreeting");
+  if(greetEl) greetEl.textContent = malayGreeting() + " · Jemputan Rasmi ABPMWS";
+
+  function updateRule(n){
+    $$(".step-rule .step-tab").forEach(function(el, i){
+      var active = (i + 1 === n);
+      el.classList.toggle("is-active", active);
+      el.classList.toggle("is-done", i + 1 < n);
+      el.setAttribute("aria-selected", String(active));
+    });
+  }
+
+  var lastStageKey = "";
+  function updateStageAmbient(){
+    var box = $("#stageShowcase"), iconWrap = $("#stageIconWrap");
+    var badgeEl = $("#stageBadge"), headEl = $("#stageHeading"), subEl = $("#stageSub");
+    if(!box) return;
+
+    var key = "idle", data = {
+      badge:"ABPM WILAYAH SARAWAK",
+      title:"Majlis Apresiasi 2026",
+      sub:"Meraikan keringat, dedikasi dan kebersamaan warga akademi di Hotel Pullman Kuching.",
+      icon:"crest"
+    };
+
+    if(!BAR.entered){
+      key = "door";
+      data = {
+        badge:"JEMPUTAN RASMI · 2026",
+        title:"Majlis Apresiasi ABPMWS",
+        sub:"Malam penuh penghormatan buat seluruh pegawai dan kakitangan Akademi Bomba Wilayah Sarawak.",
+        icon:"crest"
+      };
+    } else if(BAR.step === 1){
+      var sp = BAR.hover.spirit || state.spirit;
+      if(sp && SCHEDULE_STAGE[sp]){
+        key = "s1-" + sp;
+        data = SCHEDULE_STAGE[sp];
+      } else {
+        key = "s1-default";
+        data = {
+          badge:"ATURCARA MAJLIS",
+          title:"19:30 — 23:00 Malam",
+          sub:"Dari ketibaan tetamu kehormat hingga penyampaian anugerah penuh kenangan.",
+          icon:"arrival"
+        };
+      }
+    } else if(BAR.step === 2){
+      var fd = BAR.hover.food || state.food;
+      var fdEl = fd ? document.querySelector('#sec-2 [data-food="' + fd + '"]') : null;
+      if(fd && fdEl){
+        var fdNt = fdEl.querySelector(".nt");
+        var fdNote = fdEl.querySelector(".human-note");
+        var fdTitle = fdEl.querySelector(".tag-brief") ? fdEl.querySelector(".tag-brief").textContent.trim() : fd;
+        if(fdNt){
+          var clone = fdNt.cloneNode(true);
+          var nEl = clone.querySelector(".human-note");
+          if(nEl) nEl.remove();
+          var cleaned = clone.textContent.trim();
+          if(cleaned) fdTitle = cleaned;
+        }
+        key = "s2-" + fd;
+        data = {
+          badge:(fdEl.getAttribute("data-cat") || "MENU HIDANGAN").toUpperCase(),
+          title:fdTitle,
+          sub:fdNote ? fdNote.textContent.trim() : "Sajian istimewa Hotel Pullman Kuching.",
+          icon:"dining"
+        };
+      } else {
+        key = "s2-default";
+        data = {
+          badge:"MENU HIDANGAN · 10 SAJIAN",
+          title:"Jamuan Makan Malam",
+          sub:"2 Pembuka Selera · 1 Sup · 6 Hidangan Utama · 1 Pencuci Mulut istimewa Hotel Pullman Kuching.",
+          icon:"dining"
+        };
+      }
+    } else if(BAR.step === 3){
+      var sv = BAR.hover.serve || state.serve;
+      if(sv && AWARD_TITLES[sv]){
+        key = "s3-" + sv;
+        data = {
+          badge:"ANUGERAH PENTADBIRAN 2026",
+          title:AWARD_TITLES[sv],
+          sub:QUIP2[sv] || "",
+          icon:AWARD_STAGE_ICONS[sv] || "trophy"
+        };
+      } else {
+        key = "s3-default";
+        data = {
+          badge:"ANUGERAH PENTADBIRAN 2026",
+          title:"Sembilan Detik Penghormatan",
+          sub:"Setiap anugerah adalah tanda terima kasih tulus buat dedikasi sepanjang 2026.",
+          icon:"trophy"
+        };
+      }
+    } else if(BAR.step === 4){
+      key = "s4-gratitude" + (state.name ? "-" + first() : "");
+      data = {
+        badge:"SETULUS PENGHARGAAN · ABPMWS",
+        title:state.name ? "Terima Kasih, " + first() : "Setinggi-Tinggi Terima Kasih",
+        sub:"Segala jasa, dedikasi dan kebersamaan warga ABPM Wilayah Sarawak sentiasa dikenang dan dihargai.",
+        icon:"heart"
+      };
+    }
+
+    if(key === lastStageKey) return;
+    lastStageKey = key;
+    box.classList.add("is-swap");
+    setTimeout(function(){
+      if(iconWrap) iconWrap.innerHTML = STAGE_ICONS[data.icon] || STAGE_ICONS.crest;
+      if(badgeEl) badgeEl.textContent = data.badge;
+      if(headEl) headEl.textContent = data.title;
+      if(subEl) subEl.textContent = data.sub;
+      box.classList.remove("is-swap");
+    }, reduceMotion ? 0 : 100);
+  }
+
+  $$('[data-fill="when"]').forEach(function(el){ el.textContent = PARTY.dayLabel + " · " + PARTY.time; });
+  $$('[data-fill="day"]').forEach(function(el){ el.textContent = PARTY.dayLabel + ", " + PARTY.time; });
+  $$('[data-fill="place"]').forEach(function(el){ el.textContent = PARTY.place; });
+  $("#mapLink").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(PARTY.mapQuery);
+  if(PARTY.age) $("#doorTitle").textContent = "I'm turning " + PARTY.age + ".";
+
+  function nameFromHash(){
+    var h = (location.hash || "").replace(/^#/, "");
+    if(!h || h === "host") return "";
+    try{ h = decodeURIComponent(h); }catch(e){}
+    h = h.replace(/[_.~]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
+    return h.charAt(0).toUpperCase() + h.slice(1);
+  }
+  function first(){
+    var parts = (state.name || "").trim().split(/\s+/);
+    if(!parts.length || !parts[0]) return "";
+    if(/^(en\.?|encik|pn\.?|puan|tn\.?|tuan|cik|dr\.?|datuk|dato|yb|ts\.?)$/i.test(parts[0]) && parts[1]){
+      return parts[0] + " " + parts[1];
+    }
+    return parts[0];
+  }
+  function slug(name){ return name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(/\s+/g, "_").replace(/[^A-Za-z0-9._~-]/g, ""); }
+
+  function describe(){
+    var s = state.spirit, v = state.serve, S = SPIRITS[s], M = MIXERS[v];
+    if(!s) return {complete:false};
+    if(s === "none") return M ? {complete:true, title:cap1(M.word), have:"Just " + an(M.word) + " for me.", pour:an(M.word)} : {complete:false};
+    if(!v) return {complete:false};
+    if(M) return {complete:true, title:S.label + " & " + M.short, have:"I'll have " + an(S.word) + " and " + M.short + ".", pour:an(S.word) + " and " + M.short};
+    if(v === "neat") return {complete:true, title:S.label + ", neat", have:"I'll have " + an(S.word) + ", neat.", pour:an(S.word)};
+    return {complete:true, title:S.label + " on the rocks", have:"I'll have " + an(S.word) + " on the rocks.", pour:an(S.word)};
+  }
+
+  function partyStart(){
+    var p = PARTY.day.split("-").map(Number), t = PARTY.time.split(":").map(Number), guess = Date.UTC(p[0], p[1] - 1, p[2], t[0], t[1]);
+    try{
+      var o = {}; new Intl.DateTimeFormat("en-US", {timeZone:PARTY.timeZone, hourCycle:"h23", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit"})
+        .formatToParts(new Date(guess)).forEach(function(x){ o[x.type] = x.value; });
+      return new Date(guess - (Date.UTC(+o.year, +o.month - 1, +o.day, +o.hour, +o.minute) - guess));
+    }catch(e){ return new Date(guess); }
+  }
+  function calendar(d){
+    var start = partyStart(), end = new Date(start.getTime() + PARTY.hours * 3600000);
+    var utc = function(x){ return x.toISOString().replace(/[-:]|\.\d{3}/g, ""); };
+    var details = "DRESS CODE: CEO Syarikat. Pintu dibuka 19:30. " + (d && d.complete ? "(" + d.title + ") " : "") + location.origin + location.pathname;
+    var google = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(PARTY.title) +
+      "&dates=" + utc(start) + "/" + utc(end) + "&details=" + encodeURIComponent(details) + "&location=" + encodeURIComponent(PARTY.place);
+    var esc = function(v){ return String(v).replace(/\\/g, "\\\\").replace(/[,;]/g, "\\$&").replace(/\n/g, "\\n"); };
+    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ABPMWS Majlis Apresiasi//MS", "BEGIN:VEVENT",
+      "UID:" + PARTY.day + "-" + PARTY.host.replace(/\W/g, "") + "@abpmws-majlis-apresiasi", "DTSTAMP:" + utc(new Date()),
+      "DTSTART:" + utc(start), "DTEND:" + utc(end), "SUMMARY:" + esc(PARTY.title), "LOCATION:" + esc(PARTY.place),
+      "DESCRIPTION:" + esc(details), "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    return {google:google, ics:"data:text/calendar;charset=utf-8," + encodeURIComponent(ics), start:start, end:end, raw:ics};
+  }
+  BAR.calendar = calendar;
+
+  var guestId = store("rb-id");
+  if(!guestId){ guestId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36); store("rb-id", guestId); }
+  var lastPosted = "";
+  function record(force){
+    var d = describe();
+    if(!state.rsvp || !state.name || location.protocol.indexOf("http") !== 0) return;
+    var body = JSON.stringify({
+      id:guestId,
+      guest:state.name,
+      attending:state.rsvp,
+      spirit:state.spirit || "",
+      serve:state.serve || "",
+      drink:d.complete ? d.title : (state.rsvp === "yes" ? "Hadir" : "Tidak hadir"),
+      song:(state.song || "").slice(0, 80)
+    });
+    if(!force && body === lastPosted) return;
+    lastPosted = body;
+    try{ fetch("/api/rsvp", {method:"POST", headers:{"Content-Type":"application/json"}, body:body, keepalive:true}).catch(function(){ lastPosted = ""; }); }catch(e){}
+  }
+
+  function go(n){
+    if(n < 1 || n > 4) n = 1;
+    BAR.hover.spirit = null;
+    BAR.hover.food = null;
+    BAR.hover.serve = null;
+    BAR.hover.rsvp = null;
+    BAR.step = n;
+    for(var i = 1; i <= 4; i++) $("#sec-" + i).classList.toggle("on", i === n);
+    updateRule(n);
+    if(!wideQuery.matches) window.scrollTo({top:0, behavior:reduceMotion ? "auto" : "smooth"});
+    render();
+    if(BAR.onChange) BAR.onChange();
+    updateStageAmbient();
+  }
+  function goDoor(){
+    BAR.hover.spirit = null;
+    BAR.hover.food = null;
+    BAR.hover.serve = null;
+    BAR.hover.rsvp = null;
+    state.food = null;
+    $$("#sec-1 .item.is-open, #sec-2 .item.is-open").forEach(function(o){ o.classList.remove("is-open"); });
+    BAR.entered = false;
+    BAR.step = 1;
+    for(var i = 1; i <= 4; i++) $("#sec-" + i).classList.toggle("on", i === 1);
+    updateRule(1);
+    $("#door").classList.remove("gone");
+    document.documentElement.classList.add("at-door");
+    if(!wideQuery.matches) window.scrollTo(0, 0);
+    render();
+    if(BAR.onChange) BAR.onChange();
+    updateStageAmbient();
+  }
+
+  function passSerial(){
+    var clean = String(guestId || "2026").replace(/[^a-z0-9]/gi, "").toUpperCase();
+    return "PAS #ABPM-2026-" + (clean.slice(0, 4) || "8801");
+  }
+
+  function render(){
+    var d = describe();
+    var who = first();
+    $("#guestWelcome").textContent = who ? (malayGreeting() + ", " + state.name) : "Salam Apresiasi";
+    $("#h-3").textContent = "Penyampaian Anugerah Pentadbiran 2026.";
+    $("#h-4").textContent = who ? ("Terima Kasih, " + state.name) : "Terima Kasih";
+
+    var gGuest = $("#gratitudeGuest"), gWhen = $("#gratitudeWhen"), gPlace = $("#gratitudePlace");
+    if(gGuest) gGuest.textContent = state.name ? ("Buat " + state.name + ",") : "Buat Tetamu Kehormat,";
+    if(gWhen) gWhen.textContent = PARTY.dayLabel + " · " + PARTY.time;
+    if(gPlace) gPlace.textContent = PARTY.place;
+
+    var activeAward = BAR.hover.serve || state.serve;
+    var q = $("#quip2"), ql = $("#quipLabel");
+    if(activeAward && QUIP2[activeAward]){
+      ql.textContent = AWARD_TITLES[activeAward] || "Sorotan Anugerah";
+      q.textContent = QUIP2[activeAward];
+      q.classList.add("is-visible");
+    } else {
+      ql.textContent = "Sorotan Anugerah";
+      q.textContent = "Sentuh atau halakan kursor pada mana-mana kategori di atas untuk membaca penghargaannya.";
+      q.classList.remove("is-visible");
+    }
+
+    var cal = calendar(d); $("#calGoogle").href = cal.google; $("#calIcs").href = cal.ics;
+  }
+
+  $$("#sec-1 [data-spirit]").forEach(function(el){
+    var key = el.getAttribute("data-spirit");
+    el.setAttribute("tabindex", "0");
+    el.addEventListener("mouseenter", function(){ BAR.hover.spirit = key; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("mouseleave", function(){ if(BAR.hover.spirit === key){ BAR.hover.spirit = null; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); } });
+    el.addEventListener("focus", function(){ BAR.hover.spirit = key; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("blur", function(){ if(BAR.hover.spirit === key){ BAR.hover.spirit = null; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); } });
+    el.addEventListener("click", function(){
+      var wasOpen = el.classList.contains("is-open");
+      $$("#sec-1 .item.is-open").forEach(function(o){ o.classList.remove("is-open"); });
+      if(!wasOpen){ el.classList.add("is-open"); BAR.hover.spirit = key; }
+      else { BAR.hover.spirit = null; }
+      if(BAR.onChange) BAR.onChange();
+      updateStageAmbient();
+    });
+  });
+
+  var allOpen = false;
+  var toggleAllBtn = $("#toggleAllSlots");
+  if(toggleAllBtn){
+    toggleAllBtn.addEventListener("click", function(){
+      allOpen = !allOpen;
+      $$("#sec-1 .item").forEach(function(o){ o.classList.toggle("is-open", allOpen); });
+      toggleAllBtn.textContent = allOpen ? "Tutup semua" : "Buka semua";
+    });
+  }
+
+  $$("#sec-2 [data-food]").forEach(function(el){
+    var key = el.getAttribute("data-food");
+    el.setAttribute("tabindex", "0");
+    el.addEventListener("mouseenter", function(){ BAR.hover.food = key; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("mouseleave", function(){ if(BAR.hover.food === key){ BAR.hover.food = null; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); } });
+    el.addEventListener("focus", function(){ BAR.hover.food = key; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("blur", function(){ if(BAR.hover.food === key){ BAR.hover.food = null; if(BAR.onChange) BAR.onChange(); updateStageAmbient(); } });
+    el.addEventListener("click", function(){
+      var wasOpen = el.classList.contains("is-open");
+      $$("#sec-2 .item.is-open").forEach(function(o){ o.classList.remove("is-open"); });
+      if(!wasOpen){ el.classList.add("is-open"); state.food = key; BAR.hover.food = key; }
+      else { state.food = null; BAR.hover.food = null; }
+      if(BAR.onChange) BAR.onChange();
+      updateStageAmbient();
+    });
+  });
+
+  var allMenuOpen = false;
+  var toggleAllMenuBtn = $("#toggleAllMenu");
+  if(toggleAllMenuBtn){
+    toggleAllMenuBtn.addEventListener("click", function(){
+      allMenuOpen = !allMenuOpen;
+      $$("#sec-2 .item").forEach(function(o){ o.classList.toggle("is-open", allMenuOpen); });
+      toggleAllMenuBtn.textContent = allMenuOpen ? "Tutup semua" : "Buka semua";
+    });
+  }
+
+  $$("#sec-3 [data-mixer]").forEach(function(el){
+    var key = el.getAttribute("data-mixer");
+    el.addEventListener("mouseenter", function(){ BAR.hover.serve = key; render(); if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("mouseleave", function(){ if(BAR.hover.serve === key){ BAR.hover.serve = null; render(); if(BAR.onChange) BAR.onChange(); updateStageAmbient(); } });
+    el.addEventListener("focus", function(){ BAR.hover.serve = key; render(); if(BAR.onChange) BAR.onChange(); updateStageAmbient(); });
+    el.addEventListener("click", function(){
+      var same = (state.serve === key);
+      state.serve = same ? null : key;
+      $$("#sec-3 .item").forEach(function(o){ o.classList.toggle("is-selected", o.getAttribute("data-mixer") === state.serve); });
+      render();
+      if(BAR.onChange) BAR.onChange();
+      updateStageAmbient();
+    });
+  });
+
+  var shareBtn = $("#shareInviteBtn");
+  if(shareBtn){
+    shareBtn.addEventListener("click", function(){
+      var shareUrl = location.origin + location.pathname;
+      if(navigator.share){
+        navigator.share({title:PARTY.title, text:"Jemputan Majlis Apresiasi ABPM Wilayah Sarawak 2026 di Hotel Pullman Kuching!", url:shareUrl}).catch(function(){});
+      } else if(navigator.clipboard){
+        navigator.clipboard.writeText(shareUrl).then(function(){
+          shareBtn.textContent = "Pautan disalin!";
+          setTimeout(function(){ shareBtn.textContent = "Kongsi pautan"; }, 2200);
+        }).catch(function(){});
+      }
+    });
+  }
+
+  document.addEventListener("click", function(e){
+    if(!$("#host").hidden) return;
+    var t = e.target.closest("[data-go]");
+    if(t){
+      if(t.disabled) return;
+      var dest = t.getAttribute("data-go");
+      if(dest === "door") goDoor(); else go(+dest);
+      return;
+    }
+  });
+  window.addEventListener("pagehide", function(){ record(); });
+
+  document.documentElement.classList.add("at-door");
+  var hashName = nameFromHash();
+  var prevRsvp = store("rb-rsvp");
+  if(prevRsvp === "yes" || prevRsvp === "no") state.rsvp = prevRsvp;
+
+  if(hashName){
+    state.name = hashName;
+    var leadEl = $("#doorLead"), lead = leadEl.textContent.trim();
+    leadEl.textContent = "Salam hormat " + hashName + ", " + (lead ? lead.charAt(0).toLowerCase() + lead.slice(1) : "anda dijemput ke Majlis Apresiasi ABPM Wilayah Sarawak 2026.");
+    $("#nameField").hidden = true;
+  } else {
+    var saved = store("rb-name");
+    if(saved) $("#guestName").value = saved;
+  }
+  $("#guestName").addEventListener("input", function(){ if(this.value.trim()){ $("#nameHint").hidden = true; this.classList.remove("missing"); } });
+  $("#doorForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    if(!hashName){
+      var n = $("#guestName").value.replace(/\s+/g, " ").trim().slice(0, 80);
+      if(!n){ $("#nameHint").hidden = false; $("#guestName").classList.add("missing"); $("#guestName").focus(); return; }
+      state.name = n; store("rb-name", n);
+    }
+    $("#door").classList.add("gone");
+    document.documentElement.classList.remove("at-door");
+    BAR.entered = true; updateRule(1); render();
+    if(BAR.onEnter) BAR.onEnter();
+    updateStageAmbient();
+  });
+
+  function partyToday(){
+    try{ return new Intl.DateTimeFormat("en-CA", {timeZone:PARTY.timeZone, year:"numeric", month:"2-digit", day:"2-digit"}).format(new Date()); }
+    catch(e){ var n = new Date(); return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0"); }
+  }
+  var targetMs = partyStart().getTime();
+  function pad2(n){ return String(Math.max(0, n)).padStart(2, "0"); }
+  function countdown(){
+    var now = Date.now();
+    var diff = targetMs - now;
+    var days = Math.round((Date.parse(PARTY.day) - Date.parse(partyToday())) / 86400000);
+    $("#countdown").textContent = days > 1 ? days + " hari lagi" : days === 1 ? "esok malam" : days === 0 ? "malam ini!" : "terima kasih atas kehadiran";
+
+    var strip = $("#cdStrip");
+    if(!strip) return;
+    if(diff <= 0){
+      $("#cdD").textContent = "00"; $("#cdH").textContent = "00"; $("#cdM").textContent = "00"; $("#cdS").textContent = "00";
+      return;
+    }
+    var totalSec = Math.floor(diff / 1000);
+    var d = Math.floor(totalSec / 86400);
+    var h = Math.floor((totalSec % 86400) / 3600);
+    var m = Math.floor((totalSec % 3600) / 60);
+    var s = totalSec % 60;
+    $("#cdD").textContent = String(d);
+    $("#cdH").textContent = pad2(h);
+    $("#cdM").textContent = pad2(m);
+    $("#cdS").textContent = pad2(s);
+  }
+  countdown(); setInterval(countdown, 1000);
+
+  var SITE_URL = location.origin + location.pathname.replace(/index\.html$/, "");
+  var rows = [];
+  if(PARTY.sheetUrl){
+    $("#hostLogin").hidden = true;
+    hostError("Answers go straight to your Google Sheet, with an email for each new one.");
+  }
+  function showHost(){
+    var on = location.hash === "#host";
+    $("#host").hidden = !on;
+    if(on){
+      $("#door").classList.add("gone"); document.documentElement.classList.remove("at-door");
+      var k = null; try{ k = sessionStorage.getItem("rb-host"); }catch(e){}
+      if(k && !PARTY.sheetUrl){ $("#hostKey").value = k; loadRsvps(); }
+    }
+  }
+  function hostError(msg){ var el = $("#hostErr"); el.textContent = msg || ""; el.hidden = !msg; }
+  function loadRsvps(){
+    var key = $("#hostKey").value;
+    if(!key){ hostError("Sila masukkan kata laluan dahulu."); return; }
+    hostError("");
+    fetch("/api/rsvps", {headers:{Authorization:"Bearer " + key}, cache:"no-store"})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(!res.ok){ hostError(res.j.error || "Kata laluan tidak sah."); $("#hostData").hidden = true; return; }
+        try{ sessionStorage.setItem("rb-host", key); }catch(e){}
+        rows = res.j.rsvps || []; drawRsvps();
+      })
+      .catch(function(){ hostError("Tidak dapat menghubungi pelayan. Pastikan berjalan di Vercel atau npm run dev."); });
+  }
+  function el(tag, text, cls){ var e = document.createElement(tag); if(text != null) e.textContent = text; if(cls) e.className = cls; return e; }
+  function drawRsvps(){
+    $("#hostData").hidden = false;
+    var yes = rows.filter(function(r){ return r.attending === "yes"; });
+    $("#stYes").textContent = yes.length;
+    $("#stNo").textContent = rows.length - yes.length;
+    $("#stSent").textContent = rows.filter(function(r){ return r.song && r.song.trim(); }).length;
+
+    var PER = 4, SHOT = 75, TOP = 150, spirits = {}, mixers = {}, ice = 0, people = {};
+    yes.forEach(function(r){
+      if(SPIRITS[r.spirit]){ spirits[r.spirit] = (spirits[r.spirit] || 0) + 1; (people[r.spirit] = people[r.spirit] || []).push(r.guest); }
+      if(MIXERS[r.serve]){ mixers[r.serve] = (mixers[r.serve] || 0) + 1; (people["m-" + r.serve] = people["m-" + r.serve] || []).push(r.guest); }
+      if(MIXERS[r.serve] || r.serve === "rocks") ice++;
+    });
+    var shop = $("#shop"); shop.textContent = "";
+    function line(name, qty, who){ var li = el("li"), l = el("div"); l.appendChild(el("span", name)); l.appendChild(el("span", who, "why")); li.appendChild(l); li.appendChild(el("span", qty, "qty")); shop.appendChild(li); }
+    line("Jumlah Kerusi Disahkan", yes.length + " tetamu", yes.length ? yes.map(function(r){ return r.guest; }).join(", ") : "Belum ada pengesahan hadir.");
+    Object.keys(SPIRITS).forEach(function(k){
+      var n = spirits[k]; if(!n) return;
+      var bottles = Math.max(1, Math.ceil(n * PER * SHOT / 750));
+      line(SPIRITS[k].label, bottles + " × 75 cl", n + " tetamu: " + people[k].join(", "));
+    });
+    Object.keys(MIXERS).forEach(function(k){
+      var n = mixers[k]; if(!n) return;
+      line(AWARD_TITLES[k] || cap1(MIXERS[k].word), n + " pilihan", people["m-" + k].join(", "));
+    });
+    $("#shopNote").textContent = "Ringkasan masa nyata berdasarkan pengesahan kehadiran tetamu.";
+
+    var tb = $("#orders"); tb.textContent = "";
+    rows.forEach(function(r){
+      var tr = el("tr");
+      tr.appendChild(el("td", r.guest));
+      tr.appendChild(el("td", r.attending === "yes" ? "Hadir" : "Tidak hadir", r.attending === "yes" ? "" : "no"));
+      tr.appendChild(el("td", r.drink || "—"));
+      tr.appendChild(el("td", r.song || "—"));
+      tr.appendChild(el("td", r.sentOnWhatsapp ? "Ya" : "—", r.sentOnWhatsapp ? "" : "no"));
+      var when = ""; try{ when = new Date(r.updatedAt).toLocaleString("ms-MY", {day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"}); }catch(e){}
+      tr.appendChild(el("td", when));
+      tb.appendChild(tr);
+    });
+    if(!rows.length){ var tr = el("tr"), td = el("td", "Belum ada rekod kehadiran lagi."); td.colSpan = 6; tr.appendChild(td); tb.appendChild(tr); }
+  }
+  $("#hostLogin").addEventListener("submit", function(e){ e.preventDefault(); loadRsvps(); });
+  $("#hostRefresh").addEventListener("click", loadRsvps);
+  $("#hostCsv").addEventListener("click", function(){
+    var q = function(v){ return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; };
+    var csv = ["Tetamu,Kehadiran,Slot,Kategori,Ringkasan,Ucapan,WhatsApp,Masa"].concat(rows.map(function(r){
+      return [r.guest, r.attending, r.spirit, r.serve, r.drink, r.song, r.sentOnWhatsapp ? "yes" : "no", r.updatedAt].map(q).join(",");
+    })).join("\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv"})); a.download = "kehadiran-abpmws.csv"; a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+  });
+  var links = [];
+  $("#hostMake").addEventListener("click", function(){
+    var names = $("#hostNames").value.split(/\n/).map(function(s){ return s.trim(); }).filter(Boolean);
+    var ul = $("#hostList"); ul.textContent = ""; links = [];
+    names.forEach(function(n){
+      var url = SITE_URL + "#" + slug(n); links.push(n + ": " + url);
+      var li = el("li"), label = el("div"), b = el("button", "Salin", "btn btn-ghost btn-sm");
+      label.style.minWidth = "0"; label.appendChild(el("div", n)); label.appendChild(el("code", url)); b.type = "button";
+      b.addEventListener("click", function(){ try{ navigator.clipboard.writeText(url).then(function(){ b.textContent = "Disalin"; }, function(){ b.textContent = "Pilih teks"; }); }catch(e){ b.textContent = "Pilih teks"; } });
+      li.appendChild(label); li.appendChild(b); ul.appendChild(li);
+    });
+    $("#hostCopyAll").disabled = !links.length;
+  });
+  $("#hostCopyAll").addEventListener("click", function(){ var b = this; try{ navigator.clipboard.writeText(links.join("\n")).then(function(){ b.textContent = "Semua disalin!"; setTimeout(function(){ b.textContent = "Salin semua"; }, 2000); }, function(){ b.textContent = "Gagal salin"; }); }catch(e){} });
+  $("#hostClose").addEventListener("click", function(e){ e.preventDefault(); history.replaceState(null, "", location.pathname); $("#host").hidden = true; $("#door").classList.remove("gone"); document.documentElement.classList.add("at-door"); });
+  window.addEventListener("hashchange", showHost);
+  showHost();
+
+  render();
+  updateStageAmbient();
+})();
+</script>
+
+<script type="module" src="bar.js"></script>
+<script>
+["touchstart", "click"].forEach(function (evt) {
+  window.addEventListener(evt, function () {
+    document.querySelectorAll("video.stage-video.is-active").forEach(function (v) {
+      if (v.paused) v.play().catch(function () {});
+    });
+  }, { once: true, passive: true });
+});
+</script>
+</body>
+</html>

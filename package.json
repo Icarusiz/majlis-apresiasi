@@ -1,0 +1,18 @@
+{
+  "name": "firefighters-party-invite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A firefighters-themed party invite with a video bar showcase and RSVP.",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.8.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
