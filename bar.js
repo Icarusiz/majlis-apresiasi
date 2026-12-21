@@ -37,7 +37,7 @@
 
 export const VIDEO_CONFIG = {
   settings: {
-    muted: true,                // keep true for reliable autoplay across browsers
+    muted: false,                // keep true for reliable autoplay across browsers
     loop: true,                 // loop videos by default
     fit: "cover",               // "cover" fills the stage; "contain" shows the entire frame
     position: "center center",  // CSS object-position (e.g. "center center", "50% 40%")
@@ -483,7 +483,7 @@ function loadVideoInto(videoEl, candidate) {
 
     clearVideo(videoEl);
     videoEl.muted = isMuted;
-    videoEl.defaultMuted = true;
+    videoEl.defaultMuted = isMuted;
     videoEl.loop = candidate.loop;
     videoEl.playsInline = true;
     videoEl.setAttribute("playsinline", "");
