@@ -727,6 +727,23 @@ if (soundBtn) {
   });
 }
 
+// Auto-unmute on first tap/click if the browser blocked initial audio
+function unlockAudio(e) {
+  window.removeEventListener("click", unlockAudio);
+  window.removeEventListener("touchend", unlockAudio);
+  if (soundBtn && soundBtn.contains(e.target)) return;
+  if (isMuted) {
+    isMuted = false;
+    videos.forEach((v) => { v.muted = false; });
+    if (activeEl && activeEl.tagName === "VIDEO" && activeEl.classList.contains("is-active")) {
+      safePlay(activeEl);
+    }
+    updateSoundButton(!!activeKey && activeKind === "video");
+  }
+}
+window.addEventListener("click", unlockAudio);
+window.addEventListener("touchend", unlockAudio);
+
 document.addEventListener("visibilitychange", () => {
   if (!activeEl || activeEl.tagName !== "VIDEO" || !activeEl.classList.contains("is-active")) return;
   if (document.hidden) {
