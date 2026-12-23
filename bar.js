@@ -84,15 +84,15 @@ export const VIDEO_CONFIG = {
   // Optional: override image when hovering an award on Step 3 (Anugerah)
   // Leave as "" to keep showing the idle video. Example: cola: "images/cola.jpg"
   mixers: {
-    cola: "",
-    lime: "",
-    orange: "",
-    mango: "",
-    grape: "",
-    tonic: "",
-    soda: "",
-    ginger: "",
-    cranberry: ""
+    cola: "anugerah/a1.jpg",
+    lime: "anugerah/a2.jpg",
+    orange: "anugerah/a3.jpg",
+    mango: "anugerah/a4.jpg",
+    grape: "anugerah/a5.jpg",
+    tonic: "anugerah/a6.jpg",
+    soda: "anugerah/a7.jpg",
+    ginger: "anugerah/a8.jpg",
+    cranberry: "anugerah/gambar.jpg"
   },
 
   // Optional: exact "slot+award" image overrides (highest priority on Step 3)
